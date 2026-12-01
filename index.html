@@ -55,6 +55,7 @@ header.top p{margin:0;font-size:.75rem;color:var(--sub)}
 .cta .acts{display:flex;flex-wrap:wrap;gap:8px}
 .cta .acts a{display:inline-flex;align-items:center;justify-content:center;flex:1 1 140px;min-height:44px;padding:8px 14px;border-radius:999px;font-weight:700;font-size:.875rem;text-decoration:none;background:var(--brand);color:#fff}
 .cta .acts a.sub{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.cta p.note{margin:10px 0 0;font-size:.75rem;line-height:1.5}
 .cta .more{display:inline-block;margin-top:10px;font-size:.75rem;color:var(--sub);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 .next{margin:24px 0 24px}
 .next .lead{font-size:.875rem;color:var(--sub);margin:0}
@@ -181,6 +182,7 @@ footer p{margin:0 0 6px}
   <details class="cal" id="cal">
     <summary>カレンダーに登録する</summary>
     <p class="hint">上で選んだ推しの予定を、Googleカレンダーや iPhone のカレンダーに登録できます。一度登録すれば、新しい締切も自動で追加されます（反映までGoogleは半日〜1日ほどかかります。急ぎの先着はこのサイトで確認してください）。</p>
+    <p class="hint">📱iPhoneは登録画面の「アラートを削除」をオフにすると、締切の通知が届きます。</p>
     <div id="calBody"></div>
   </details>
 
@@ -293,7 +295,8 @@ function renderCta(){
   const g = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(wc);
   box.innerHTML = `<h2>${esc(gName)}の締切を、自分のカレンダーに📅</h2>
     <p>自分の推しだけの締切を選択したい場合は<br>「メンバーを選んで登録する」から選べます。</p>
-    <div class="acts"><a href="${esc(g)}" target="_blank" rel="noopener" data-gc="cta-google-${esc(f)}">Googleカレンダー</a><a class="sub" href="${esc(wc)}" data-gc="cta-iphone-${esc(f)}">iPhoneカレンダー</a></div>
+    <div class="acts"><a href="${esc(wc)}" data-gc="cta-iphone-${esc(f)}">iPhoneカレンダーに登録</a><a class="sub" href="${esc(g)}" target="_blank" rel="noopener" data-gc="cta-google-${esc(f)}">Googleカレンダー</a></div>
+    <p class="note">📱iPhoneは登録画面の「アラートを削除」をオフにすると、締切の通知が届きます</p>
     <button type="button" class="more" id="ctaMore">メンバーを選んで登録する</button>`;
   box.hidden = false;
   document.getElementById("ctaMore").addEventListener("click", () => {
@@ -316,7 +319,7 @@ function renderCal(){
   body.innerHTML = rows.map(([label, f]) => {
     const wc = "webcal://" + host + "/cal/" + f + ".ics";
     const g = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(wc);
-    return `<div class="row"><h3>${esc(label)}</h3><div class="acts"><a href="${esc(g)}" target="_blank" rel="noopener" data-gc="cal-google-${esc(f)}">Googleカレンダーに追加</a><a href="${esc(wc)}" data-gc="cal-iphone-${esc(f)}">iPhoneのカレンダーに追加</a></div></div>`;
+    return `<div class="row"><h3>${esc(label)}</h3><div class="acts"><a href="${esc(wc)}" data-gc="cal-iphone-${esc(f)}">iPhoneのカレンダーに追加</a><a href="${esc(g)}" target="_blank" rel="noopener" data-gc="cal-google-${esc(f)}">Googleカレンダーに追加</a></div></div>`;
   }).join("") + (rows.length > 1 ? `<p class="hint" style="margin-top:8px">同じグループで複数のメンバーを登録すると、グループ全体の予定は重なって表示されます。箱推しの方は「全員を選ぶ」にすると1つにまとまります。</p>` : "");
 }
 
