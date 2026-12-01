@@ -295,7 +295,7 @@ function renderCta(){
   const g = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(wc);
   box.innerHTML = `<h2>${esc(gName)}の締切を、自分のカレンダーに📅</h2>
     <p>自分の推しだけの締切を選択したい場合は<br>「メンバーを選んで登録する」から選べます。</p>
-    <div class="acts"><a href="${esc(wc)}" data-gc="cta-iphone-${esc(f)}">iPhoneカレンダーに登録</a><a class="sub" href="${esc(g)}" target="_blank" rel="noopener" data-gc="cta-google-${esc(f)}">Googleカレンダー</a></div>
+    <div class="acts"><a href="${esc(wc)}" data-gc="cta-iphone-${esc(f)}">iPhoneカレンダー</a><a class="sub" href="${esc(g)}" target="_blank" rel="noopener" data-gc="cta-google-${esc(f)}">Googleカレンダー</a></div>
     <p class="note">📱iPhoneは登録画面の「アラートを削除」をオフにすると、締切の通知が届きます</p>
     <button type="button" class="more" id="ctaMore">メンバーを選んで登録する</button>`;
   box.hidden = false;
