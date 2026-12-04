@@ -173,7 +173,7 @@ def list_superdragon():
     return out
 
 
-# MAILIVIS（スターダスト公式通販）のショップのうち、超特急・M!LK に関係するもの。メンバー個人やユニットのショップは members を付ける
+# MAILIVIS（スターダスト公式通販）のショップのうち、超特急・M!LK に関係するもの（ほかのグループは list_mailivis の後半で全体のお知らせから拾う）。メンバー個人やユニットのショップは members を付ける
 MAILIVIS_SHOPS = {
     "3-chahan": ("超特急", ["シューヤ", "マサヒロ"]),
     "3-takamatsu-aloha": ("超特急", ["アロハ"]),
@@ -213,7 +213,53 @@ def list_mailivis():
                 continue
             e = out.setdefault(base + href, {"group": group, "title": clean(t.group(1)) if t else "", "cats": ["MAILIVIS"], "pub": pub, "site_tags": []})
             e["site_tags"] = sorted(set(e["site_tags"]) | set(members))
+    # 上のショップ一覧にないメンバー（ほかの8グループのソロ・ユニットなど）は、MAILIVIS 全体のお知らせ一覧から名前で拾う
+    try:
+        h = get(f"{base}/shop/topic/topicdetaillist.aspx?category=0")
+    except Exception as ex:
+        PARTIAL_ERRORS.append(f"MAILIVIS 全体のお知らせ: {ex}")
+        return out
+    for href, body in re.findall(r'<a href="(/shop/t/t\d+/)">(.*?)</a>', h, re.S):
+        g = re.search(r'txt-genre">(.*?)</p>', body, re.S)
+        t = re.search(r'block-top-topic--heading">(.*?)</p>', body, re.S)
+        d = re.search(r'txt-date">\s*(\d{4})\.(\d\d)\.(\d\d)', body)
+        pub = "-".join(d.groups()) if d else ""
+        if pub and pub < oldest:
+            continue
+        hit = mailivis_match(clean(g.group(1)) if g else "", clean(t.group(1)) if t else "")
+        if not hit:
+            continue
+        group, members = hit
+        e = out.setdefault(base + href, {"group": group, "title": clean(t.group(1)) if t else "", "cats": ["MAILIVIS"], "pub": pub, "site_tags": []})
+        e["site_tags"] = sorted(set(e["site_tags"]) | set(members))
     return out
+
+
+# MAILIVIS のお知らせを EBiDAN 10グループに振り分ける。ショップ名（txt-genre）が名前と一致するか、見出しにグループ名か漢字のフルネームがあるもの
+MAILIVIS_EXTRA = {"ハイドアウト404": ("超特急", ["リョウガ", "ユーキ"]), "チャーはん": ("超特急", ["シューヤ", "マサヒロ"]), "超チャーはん": ("超特急", ["シューヤ", "マサヒロ"]),
+                  "スパドラ": ("SUPER★DRAGON", []), "ゲンジブ": ("原因は自分にある。", []), "原因は自分にある": ("原因は自分にある。", [])}
+
+
+def mailivis_match(genre, heading):
+    n = lambda x: unicodedata.normalize("NFKC", x).strip()
+    genre, heading = n(genre), n(heading)
+    names = {}
+    for g, ms in GROUPS.items():
+        names[n(g)] = (g, [])
+        for m in ms:
+            names[n(m)] = (g, [m])
+            for a in ALIASES.get(g, {}).get(m, []):
+                names[n(a)] = (g, [m])
+    for k, v in MAILIVIS_EXTRA.items():
+        names[n(k)] = v
+    if genre in names:
+        return names[genre]
+    for k, v in names.items():
+        # カタカナや英字だけの短い名前（カイ・SHOW など）は別の言葉に紛れるので、見出しでは使わない
+        long_name = len(k) >= 3 and not re.fullmatch(r"[ァ-ヶー]+|[A-Za-z ]+", k)
+        if (not v[1] or long_name) and k in heading:
+            return v
+    return None
 
 
 def skip(e):
