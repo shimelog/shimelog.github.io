@@ -10,45 +10,8 @@ X-WR-CALDESC:公式の告知から拾った締切（非公式）。申し
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:7993cf3be597f3f1ff22@shimelog
-DTSTAMP:20261207T063014Z
-DTSTART:20261130T142900Z
-DTEND:20261130T145900Z
-SUMMARY:【販売締切】ICEx ニコニコニコイチ FCセット
-DESCRIPTION:8thシングル『ニコニコニコイチ』FC限定セッ
- ト\nICEx COOLer BOX会員限定（VICTOR ONLINE STORE）\nアクリル
- スタンド4種付き。コンビニ払いは11/28(土)18:00まで\n公
- 式の告知：https://icex.jp/contents/1121194\nしめろぐ（非公式
- ）：https://shimelog.github.io
-URL:https://icex.jp/contents/1121194
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】ICEx ニコニコニコイチ FCセット
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ff77ee1021cdfc39e450@shimelog
-DTSTAMP:20261207T063014Z
-DTSTART:20261130T142900Z
-DTEND:20261130T145900Z
-SUMMARY:【特典締切】ICEx ニコニコニコイチ
-DESCRIPTION:8thシングル『ニコニコニコイチ』\n早期予約
- キャンペーン\n対象店舗で予約するといつでもICExとニ
- コイチ クリアフレームカード（ランダム8種）。店舗
- は閉店時間まで。イベント対象商品（NZS\,NCS品番）は
- 対象外\n公式の告知：https://icex.jp/contents/1121190\nしめろ
- ぐ（非公式）：https://shimelog.github.io
-URL:https://icex.jp/contents/1121190
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【特典締切】ICEx ニコニコニコイチ
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:be2008bff5c14d7591b7@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261201T142900Z
 DTEND:20261201T145900Z
 SUMMARY:【入金締切・抽選】ICEx NICOx LAND ツアー
@@ -65,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2a07c7a36f2ffae7315@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261206T142900Z
 DTEND:20261206T145900Z
 SUMMARY:【申込締切・抽選】ICEx NICOx LAND
@@ -83,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f82299bd98466fb1d59@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261207T142900Z
 DTEND:20261207T145900Z
 SUMMARY:【予約締切】ICEx EBiDANオリジナルグッズ
@@ -101,25 +64,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca5ee769822baad312c@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261208T142900Z
 DTEND:20261208T145900Z
-SUMMARY:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【応募締切】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券\nリリイベ 12/12(土) イオン
- モール幕張新都心\n応募数が定員を超えた場合は抽選\n
- 公式の告知：https://icex.jp/contents/1134849\nしめろぐ（非公
- 式）：https://shimelog.github.io
+ 理券\n事前応募CD購入整理券\nイベント 12/12(土) イオン
+ モール幕張新都心\nLINEで申込・応募多数の場合は抽選\
+ n公式の告知：https://icex.jp/contents/1134849\nしめろぐ（非
+ 公式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+DESCRIPTION:【応募締切】ICEx ニコイチ CD購入整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7cfc3ee49bbac9a93676@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261209T142900Z
 DTEND:20261209T145900Z
 SUMMARY:【申込締切・抽選】ICEx ダンエビ祭2027
@@ -139,20 +102,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d71e12f08a6c46e79d@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261210T090000Z
 DTEND:20261210T093000Z
-SUMMARY:【当選発表・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【当選発表】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券（整理番号発表）\nリリイ
- ベ 12/12(土) イオンモール幕張新都心\n公式の告知：https
+ 理券\n事前応募CD購入整理券（整理番号発表）\nイベン
+ ト 12/12(土) イオンモール幕張新都心\n公式の告知：https
  ://icex.jp/contents/1134849\nしめろぐ（非公式）：https://shimel
  og.github.io
 URL:https://icex.jp/contents/1134849
 END:VEVENT
 BEGIN:VEVENT
 UID:8cde5b26311517905167@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261211T043000Z
 DTEND:20261211T050000Z
 SUMMARY:【当落発表・抽選】ICEx NICOx LAND
@@ -164,7 +127,7 @@ URL:https://icex.jp/contents/1132811
 END:VEVENT
 BEGIN:VEVENT
 UID:897e9ee9e42b1eab5393@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261214T142900Z
 DTEND:20261214T145900Z
 SUMMARY:【応募締切・抽選】ICEx LOVEだね フォローCP
@@ -183,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2933cde4c14c3dbe0f@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261214T142900Z
 DTEND:20261214T145900Z
 SUMMARY:【入金締切・抽選】ICEx NICOx LAND
@@ -200,25 +163,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24ebc62915095bd73b90@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261215T142900Z
 DTEND:20261215T145900Z
-SUMMARY:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【応募締切】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券\nリリイベ 12/19(土) セブン
- パークアリオ柏\n応募数が定員を超えた場合は抽選\n公
- 式の告知：https://icex.jp/contents/1134849\nしめろぐ（非公式
- ）：https://shimelog.github.io
+ 理券\n事前応募CD購入整理券\nイベント 12/19(土) セブン
+ パークアリオ柏\nLINEで申込・応募多数の場合は抽選\n
+ 公式の告知：https://icex.jp/contents/1134849\nしめろぐ（非公
+ 式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+DESCRIPTION:【応募締切】ICEx ニコイチ CD購入整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07b4c6f97d4da7aa40e6@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261216T142900Z
 DTEND:20261216T145900Z
 SUMMARY:【販売締切・先着】ICEx ニコニコニコイチ 2ショ
@@ -239,20 +202,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ce189ec5a28f3cb3205f@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261217T090000Z
 DTEND:20261217T093000Z
-SUMMARY:【当選発表・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【当選発表】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券（整理番号発表）\nリリイ
- ベ 12/19(土) セブンパークアリオ柏\n公式の告知：https://
+ 理券\n事前応募CD購入整理券（整理番号発表）\nイベン
+ ト 12/19(土) セブンパークアリオ柏\n公式の告知：https://
  icex.jp/contents/1134849\nしめろぐ（非公式）：https://shimelog.
  github.io
 URL:https://icex.jp/contents/1134849
 END:VEVENT
 BEGIN:VEVENT
 UID:8f6fc14bfb19db07f141@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261219T022900Z
 DTEND:20261219T025900Z
 SUMMARY:【リセール締切・抽選】ICEx COOLer WORLD3 トレード
@@ -271,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:012902eeb7a133a0b7a5@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261221T142900Z
 DTEND:20261221T145900Z
 SUMMARY:【販売締切】ICEx EBiDAN 15周年BD＆本
@@ -290,38 +253,40 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c59b2b282581a7837741@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261228T142900Z
 DTEND:20261228T145900Z
-SUMMARY:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【応募締切】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券\nリリイベ 1/9(土)〜1/11(月
- 祝) 福岡・広島・常滑\n応募数が定員を超えた場合は抽
- 選\n公式の告知：https://icex.jp/contents/1134849\nしめろぐ（
- 非公式）：https://shimelog.github.io
+ 理券\n事前応募CD購入整理券\nイベント 1/9(土)〜1/11(月
+ 祝) ららぽーと福岡・ひろしまスタジアムパーク・イ
+ オンモール常滑\nLINEで申込・応募多数の場合は抽選\n
+ 公式の告知：https://icex.jp/contents/1134849\nしめろぐ（非公
+ 式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+DESCRIPTION:【応募締切】ICEx ニコイチ CD購入整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:246084f6e68571c1182e@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20261230T090000Z
 DTEND:20261230T093000Z
-SUMMARY:【当選発表・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【当選発表】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券（整理番号発表）\nリリイ
- ベ 1/9(土)〜1/11(月祝) 福岡・広島・常滑\n公式の告知：h
- ttps://icex.jp/contents/1134849\nしめろぐ（非公式）：https://sh
- imelog.github.io
+ 理券\n事前応募CD購入整理券（整理番号発表）\nイベン
+ ト 1/9(土)〜1/11(月祝) ららぽーと福岡・ひろしまスタジ
+ アムパーク・イオンモール常滑\n公式の告知：https://ice
+ x.jp/contents/1134849\nしめろぐ（非公式）：https://shimelog.git
+ hub.io
 URL:https://icex.jp/contents/1134849
 END:VEVENT
 BEGIN:VEVENT
 UID:ed13fb7733f5065c0b47@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270104T022900Z
 DTEND:20270104T025900Z
 SUMMARY:【リセール締切・抽選】ICEx COOLer WORLD3 トレード
@@ -340,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:502ff556801ed995e1d3@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270105T022900Z
 DTEND:20270105T025900Z
 SUMMARY:【リセール締切・抽選】ICEx COOLer WORLD3 トレード
@@ -359,55 +324,56 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ad86fbf0ff582e73f14b@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270112T142900Z
 DTEND:20270112T145900Z
-SUMMARY:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【応募締切】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券\nリリイベ 1/16(土)・1/17(日)
-  大阪\n応募数が定員を超えた場合は抽選\n公式の告知
- ：https://icex.jp/contents/1134849\nしめろぐ（非公式）：https:
- //shimelog.github.io
+ 理券\n事前応募CD購入整理券\nイベント 1/16(土)・1/17(日)
+  セブンパーク天美・ATCピロティ広場\nLINEで申込・応募
+ 多数の場合は抽選\n公式の告知：https://icex.jp/contents/1134
+ 849\nしめろぐ（非公式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+DESCRIPTION:【応募締切】ICEx ニコイチ CD購入整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0eb66b650ab97e209560@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270114T090000Z
 DTEND:20270114T093000Z
-SUMMARY:【当選発表・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【当選発表】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券（整理番号発表）\nリリイ
- ベ 1/16(土)・1/17(日) 大阪\n公式の告知：https://icex.jp/conte
- nts/1134849\nしめろぐ（非公式）：https://shimelog.github.io
+ 理券\n事前応募CD購入整理券（整理番号発表）\nイベン
+ ト 1/16(土)・1/17(日) セブンパーク天美・ATCピロティ広
+ 場\n公式の告知：https://icex.jp/contents/1134849\nしめろぐ（
+ 非公式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 END:VEVENT
 BEGIN:VEVENT
 UID:1a7300bbca04d2a004d3@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270119T142900Z
 DTEND:20270119T145900Z
-SUMMARY:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【応募締切】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券\nリリイベ 1/23(土)・1/24(日)
-  千葉・関東\n応募数が定員を超えた場合は抽選\n公式
- の告知：https://icex.jp/contents/1134849\nしめろぐ（非公式）
- ：https://shimelog.github.io
+ 理券\n事前応募CD購入整理券\nイベント 1/23(土)・1/24(日)
+  豊砂公園・関東某所\nLINEで申込・応募多数の場合は抽
+ 選\n公式の告知：https://icex.jp/contents/1134849\nしめろぐ（
+ 非公式）：https://shimelog.github.io
 URL:https://icex.jp/contents/1134849
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】ICEx ニコイチ CD購入整理券
+DESCRIPTION:【応募締切】ICEx ニコイチ CD購入整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebf6a3822dd5c02bf035@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:【発売日】ICEx ニコニコニコイチ
@@ -419,7 +385,7 @@ URL:https://icex.jp/contents/1121190
 END:VEVENT
 BEGIN:VEVENT
 UID:d2acf073bde0a1180f03@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:【発売日】ICEx ニコニコニコイチ
@@ -430,20 +396,20 @@ URL:https://icex.jp/contents/1121187
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee721561f9e7ef819ab@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART:20270121T090000Z
 DTEND:20270121T093000Z
-SUMMARY:【当選発表・抽選】ICEx ニコイチ CD購入整理券
+SUMMARY:【当選発表】ICEx ニコイチ CD購入整理券
 DESCRIPTION:ニコニコニコイチ リリースイベント CD購入整
- 理券\n事前応募CD購入整理券（整理番号発表）\nリリイ
- ベ 1/23(土)・1/24(日) 千葉・関東\n公式の告知：https://icex
- .jp/contents/1134849\nしめろぐ（非公式）：https://shimelog.gith
- ub.io
+ 理券\n事前応募CD購入整理券（整理番号発表）\nイベン
+ ト 1/23(土)・1/24(日) 豊砂公園・関東某所\n公式の告知：
+ https://icex.jp/contents/1134849\nしめろぐ（非公式）：https://s
+ himelog.github.io
 URL:https://icex.jp/contents/1134849
 END:VEVENT
 BEGIN:VEVENT
 UID:f6829f19a48a9809797e@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:【発売日】ICEx EBiDAN 15周年BD＆本
@@ -457,7 +423,7 @@ URL:https://icex.jp/contents/1122907
 END:VEVENT
 BEGIN:VEVENT
 UID:250c450415bb14d66114@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:【発売日】ICEx Yes! 東京 新形態
@@ -469,7 +435,7 @@ URL:https://icex.jp/contents/1129289
 END:VEVENT
 BEGIN:VEVENT
 UID:a99fb7ae9acac7c70a51@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:【発売日】ICEx EBiDANくじ vol.3
@@ -481,7 +447,7 @@ URL:https://icex.jp/contents/1126203
 END:VEVENT
 BEGIN:VEVENT
 UID:ff345a6d509c99e8f505@shimelog
-DTSTAMP:20261207T063014Z
+DTSTAMP:20261207T154916Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:【発売日】ICEx オフィシャルカレンダー
