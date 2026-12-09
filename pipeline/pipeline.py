@@ -8,7 +8,7 @@
 状態（既読の告知とそのハッシュ、掲載中の予定）はすべて PAGE.html の DATA に入っている。
 読み取り（告知本文 → 予定の構造化）はこのスクリプトでは行わない。check と merge の間で別途行う。
 """
-import sys, os, re, json, html, time, hashlib, unicodedata, urllib.request, urllib.error
+import sys, os, re, json, html, time, hashlib, unicodedata, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timedelta, timezone
 
 UA = "Mozilla/5.0 (compatible; oshi-schedule-prototype)"
@@ -23,7 +23,7 @@ GROUPS = {"超特急": ["カイ", "リョウガ", "タクヤ", "ユーキ", "タ
           "ICEx": ["志賀李玖", "山本龍人", "八神遼介", "阿久根温世", "中村旺太郎", "筒井俊旭", "竹野世梛", "千田波空斗"],
           "iiONDO": ["畑駿平", "堀蒼寿", "三村航輝", "宮本琉成", "守本勝倶", "大野遥斗", "三戸琳仁", "髙橋夢人"]}
 # 告知で本名など別の表記が使われるメンバー（照合では、どちらかの表記が本文にあればよい）
-ALIASES = {"BUDDiiS": {"FUMINORI": ["小川史記"], "MORRIE": ["森英寿"], "SEIYA": ["岡本聖哉"], "SHOW": ["西田祥"], "TAKUYA": ["大槻拓也"], "FUMIYA": ["高尾楓弥"], "SHOOT": ["森愁斗"]}}
+ALIASES = {"超特急": {"カイ": ["小笠原海"]}, "BUDDiiS": {"FUMINORI": ["小川史記"], "MORRIE": ["森英寿"], "SEIYA": ["岡本聖哉"], "SHOW": ["西田祥"], "TAKUYA": ["大槻拓也"], "FUMIYA": ["高尾楓弥"], "SHOOT": ["森愁斗"]}}
 KINDS = {"チケット": ["受付開始", "申込締切", "当落発表", "入金締切", "一般発売", "リセール締切", "配席発表"],
          "リリース・グッズ": ["発売日", "配信開始", "受付開始", "販売開始", "予約締切", "販売締切", "特典締切", "応募締切"],
          "応募・企画": ["応募締切", "当選発表"]}
@@ -273,6 +273,66 @@ def mailivis_match(genre, heading):
     return None
 
 
+# ---------- e+（イープラス）: グループ公式に出ない、メンバー個人の舞台などのチケット受付 ----------
+EPLUS_REVIEW_UNTIL = "2026-12-16"   # この日までは e+ から拾った予定を全部「確認待ち」にする（新しい情報源なので持ち主が目で確かめる）
+EPLUS_STATUS_DONE = {"1", "5"}      # 1=予定枚数終了 5=受付終了
+
+
+def eplus_search(kw):
+    h = get("https://eplus.jp/sf/search?keyword=" + urllib.parse.quote(kw))
+    for js in re.findall(r"<script[^>]*>(.*?)</script>", h, re.S):
+        if '"record_list"' in js:
+            return json.loads(js.strip())["data"]["record_list"]
+    return []
+
+
+def list_eplus():
+    """グループ名とメンバー名（漢字の名前・本名）で e+ を検索し、受付中・受付前の受付を、公演ごとに1つの「告知」にまとめる"""
+    now = now_jst().strftime("%Y%m%d%H%M%S")
+    who = {}   # 出演者欄に出てくる書き方 → (グループ, メンバー or None)
+    for g, ms in GROUPS.items():
+        who[f"({g})"] = (g, None)
+        for m in ms:
+            for n in [m] + ALIASES.get(g, {}).get(m, []):
+                if not re.fullmatch(r"[ァ-ヶー]+|[A-Za-z ]+", n):    # カタカナ・英字だけの短い名前は別人と紛れるので使わない
+                    who[n] = (g, m)
+    words = list(GROUPS) + sorted({n for n, (g, m) in who.items() if m})
+    out = {}
+    for kw in words:
+        try:
+            recs = eplus_search(kw)
+        except Exception as ex:
+            PARTIAL_ERRORS.append(f"e+ 検索「{kw}」: {ex}"); continue
+        for x in recs:
+            title = clean(((x.get("kanren_kogyo_sub") or {}).get("kogyo_name_1") or "").replace("\xa0", " "))
+            code = (x.get("kanren_kogyo_sub") or {}).get("kogyo_code", "") + (x.get("kanren_kogyo_sub") or {}).get("kogyo_sub_code", "")
+            if not title or not code:
+                continue
+            venue = clean((x.get("kanren_venue") or {}).get("venue_name") or "")
+            for u in x.get("kanren_uketsuke_koen_list") or []:
+                cast = html.unescape(u.get("shutsuensha") or "")
+                hits = {(g, m) for n, (g, m) in who.items() if n in cast}
+                if not hits or u.get("uketsuke_status") in EPLUS_STATUS_DONE or (u.get("uketsuke_end_datetime") or "") < now:
+                    continue
+                how = (u.get("hambai_hoho_label") or "").strip()
+                if "当日" in how:          # 公演前日まで毎日変わる当日引換券は載せない
+                    continue
+                method = "抽選" if how in ("プレオーダー", "抽選") else "先着" if "先着" in how else how
+                for g in {g for g, m in hits}:
+                    url = f"https://eplus.jp/sf/detail/{code}#{CAL[g][0]}"
+                    e = out.setdefault(url, {"group": g, "title": title, "cats": ["e+"], "pub": "", "site_tags": [], "body": {}, "cast": cast})
+                    e["site_tags"] = sorted(set(e["site_tags"]) | {m for gg, m in hits if gg == g and m})
+                    f = lambda t: f"{t[0:4]}年{int(t[4:6])}月{int(t[6:8])}日 {t[8:10]}:{t[10:12]}"
+                    line = f"{html.unescape(u.get('uketsuke_name_pc') or '')}（{method}）受付期間：{f(u['uketsuke_start_datetime'])}〜{f(u['uketsuke_end_datetime'])}"
+                    e["body"].setdefault(line, set()).add(f"{x.get('koenbi_term', '')[:4]}年{int(x.get('koenbi_term', '00000101')[4:6])}月{int(x.get('koenbi_term', '00000101')[6:8])}日 {venue}")
+    for e in out.values():
+        lines = [f"e+（イープラス）のチケット受付情報", f"公演名：{e['title']}", "出演：" + re.sub(r"\s+", " ", e.pop("cast"))[:400]]
+        for line, days in sorted(e["body"].items()):
+            lines += [line, "対象公演：" + "、".join(sorted(days))]
+        e["body"] = lines
+    return out
+
+
 def skip(e):
     """締切や発売日が載る見込みのない告知は読まない"""
     cats = set(c for c in e["cats"] if c)
@@ -347,7 +407,7 @@ def cmd_check(page, work):
     sources = (("超特急公式サイト", list_bullettrain), ("M!LK公式サイト", list_milk), ("SUPER★DRAGON公式サイト", list_superdragon),
                ("ONE N' ONLY公式サイト", list_onenonly), ("原因は自分にある。公式サイト", list_genjibu), ("Lienel公式サイト", list_lienel),
                ("Sakurashimeji公式サイト", list_sakurashimeji), ("BUDDiiS公式サイト", list_buddiis), ("ICEx公式サイト", list_icex),
-               ("iiONDO公式サイト", list_iiondo), ("MAILIVIS", list_mailivis))
+               ("iiONDO公式サイト", list_iiondo), ("MAILIVIS", list_mailivis), ("e+", list_eplus))
     for name, fn in sources:
         try:
             listing.update(fn())
@@ -371,7 +431,7 @@ def cmd_check(page, work):
         if k and not recent and url not in upcoming_urls:
             seen[url] = k["hash"]; continue        # 古い既読の告知は再取得しない
         try:
-            lines = main_lines(get(url))
+            lines = e["body"] if e.get("body") else main_lines(get(url))
         except Exception as ex:
             errors.append(f"{url}: {ex}"); continue
         hsh = body_hash(lines)
@@ -564,6 +624,14 @@ def cmd_merge(page, work):
                 held.append(o)
             else:
                 new.append(o)
+        if "eplus.jp" in url:
+            # 公式サイトから入っている予定と同じもの（グループ・種類・日時が同じ）は二重にしない
+            same = {(e["group"], e["kind"], e["at"]) for e in events if "eplus.jp" not in e["url"]}
+            new = [o for o in new if (o["group"], o["kind"], o["at"]) not in same]
+            held = [o for o in held if (o["group"], o["kind"], o["at"]) not in same]
+            if today.strftime("%Y-%m-%d") <= EPLUS_REVIEW_UNTIL:
+                for o in new: o["problems"] = ["e+ から自動で拾った予定（最初の1週間は確認待ち）"]
+                held, new = held + new, []
         events = [e for e in events if e["url"] != url] + new
         pending = [e for e in pending if e["url"] != url] + held
         report["added"] += len(new)
