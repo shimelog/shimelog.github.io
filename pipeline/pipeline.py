@@ -37,12 +37,23 @@ def now_jst():
     return datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(hours=9)
 
 
+BROWSER_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+
+
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = r.read().decode("utf-8", "replace")
-    time.sleep(1.0)  # サイトに負荷をかけないよう1秒あける
-    return body
+    # 公式サイトによってはブラウザ以外のアクセスを403で断ることがあるので、失敗したら少し待ってブラウザと同じ名乗りでもう一度取りにいく
+    last = None
+    for ua, wait in ((UA, 0), (BROWSER_UA, 3), (BROWSER_UA, 10)):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "ja"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = r.read().decode("utf-8", "replace")
+            time.sleep(1.0)  # サイトに負荷をかけないよう1秒あける
+            return body
+        except Exception as ex:
+            last = ex
+    raise last
 
 
 def clean(s):
