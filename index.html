@@ -230,7 +230,7 @@ body{background-color:var(--paper)}
   <details class="cal" id="cal">
     <summary>カレンダーに登録する</summary>
     <p class="hint">上で選んだ推しの予定を、Googleカレンダーや iPhone のカレンダーに登録できます。一度登録すれば、新しい締切も自動で追加されます（反映までGoogleは半日〜1日ほどかかります。急ぎの先着はこのサイトで確認してください）。</p>
-    <p class="hint">📱iPhoneは登録画面の「アラートを削除」をオフにすると、締切の通知が届きます。</p>
+    <p class="hint">📱iPhoneは登録画面の「通知を削除」（「アラートを削除」）をオフにすると、締切の通知が届きます。</p>
     <div id="calBody"></div>
   </details>
 
@@ -344,7 +344,7 @@ function renderCta(){
   box.innerHTML = `<h2>${esc(gName)}の締切を、自分のカレンダーに📅</h2>
     <p>自分の推しだけの締切を選択したい場合は<br>「メンバーを選んで登録する」から選べます。</p>
     <div class="acts"><a href="${esc(wc)}" data-gc="cta-iphone-${esc(f)}">iPhoneカレンダー</a><a class="sub" href="${esc(g)}" target="_blank" rel="noopener" data-gc="cta-google-${esc(f)}">Googleカレンダー</a></div>
-    <p class="note">📱iPhoneは登録画面の「アラートを削除」をオフにすると、締切の通知が届きます</p>
+    <p class="note">📱iPhoneは登録画面の「通知を削除」（「アラートを削除」）をオフにすると、締切の通知が届きます</p>
     <button type="button" class="more" id="ctaMore">メンバーを選んで登録する</button>`;
   box.hidden = false;
   document.getElementById("ctaMore").addEventListener("click", () => {
