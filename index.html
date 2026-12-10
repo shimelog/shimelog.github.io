@@ -18,7 +18,7 @@
 <link rel="icon" href="/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#FAFAEE; --surface:#FFFFFF; --ink:#3A1F1A; --sub:#765E56; --line:#E9E2D3;
@@ -146,6 +146,54 @@ footer p{margin:0 0 6px}
 .cal .row .acts{margin-top:0}
 .cal .row a{display:inline-flex;align-items:center;font-size:.8125rem;font-weight:700;color:var(--calm);border:1.5px solid var(--calm);border-radius:999px;padding:6px 14px;min-height:36px;text-decoration:none}
 .cal .empty-cal{font-size:.8125rem;color:var(--sub);padding:6px 0 12px}
+
+/* ===== デザイン：方眼×赤・ベージュ・まるもじ（2026/12） ===== */
+:root{--bg:#F4F9FF;--paper:#F4F9FF;--surface:#FFF3E0;--ink:#3A0F0F;--sub:#8A5148;--line:#EAD7BC;--hot:#D9231F;--hot-soft:#FFE1DF;--calm:#D9231F;--calm-soft:#FFE6E4;--chip:#FFF3E0;--gray:#EEE8E0;--gray-line:#C9BDB0;--gray-sub:#857A70;--brand:#D9231F;
+--red:#D9231F;--on-red:#FFFFFF;--grid:#C9DDF2;--btn2:#FFFFFF;
+--tab-on:#D9231F;--tab-on-ink:#fff;--tab-off:#FFF3E0;--tab-off-ink:#D9231F;--edge:#D9231F;--label:#D9231F;--label-ink:#fff;--note1:#FFF3E0;--note2:#FFE6D2;--note3:#FDEFC8;--note-hot:#FFE2DA;--tape:rgba(255,120,110,.45)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#1C1517;--paper:#1C1517;--surface:#2E2320;--ink:#F8EDE4;--sub:#CDB3A8;--line:#4A3934;--hot:#FF6B5E;--hot-soft:#4A1F1B;--calm:#FF8A7E;--calm-soft:#3F2522;--chip:#2E2320;--gray:#2A2624;--gray-line:#5E5451;--gray-sub:#B3A7A2;--brand:#FF6B5E;
+  --red:#FF6B5E;--on-red:#1C1517;--grid:#2C2A33;--btn2:#2E2320;
+  --tab-on:#FF6B5E;--tab-on-ink:#1C1517;--tab-off:#2E2320;--tab-off-ink:#FF8A7E;--edge:#FF6B5E;--label:#FF6B5E;--label-ink:#1C1517;--note1:#2E2320;--note2:#35261F;--note3:#332B1C;--note-hot:#45221E;--tape:rgba(255,107,94,.35)}
+}
+body{font-family:"Zen Maru Gothic","Noto Sans JP","Hiragino Maru Gothic ProN",sans-serif;font-weight:500;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:20px 20px}
+body::before{content:"";display:block;height:22px;background:radial-gradient(circle at 12px 0,var(--red) 12px,transparent 12.5px) 0 0/24px 22px repeat-x}
+b,strong,h1,h2,h3,button,.tag,.item .time,.item .left{font-weight:700}
+.unofficial{border:2px solid var(--red);background:var(--surface);border-radius:18px}
+.unofficial strong{background:var(--red);color:var(--on-red)}
+.cta{border:3px solid var(--red);border-radius:26px;background:var(--surface)}
+.cta h2{color:var(--red)}
+.cta .acts a{background:var(--red);color:var(--on-red)}
+.cta .acts a.sub{background:var(--btn2);color:var(--red);border:2px solid var(--red);white-space:nowrap;padding:8px 10px}
+.next .count{color:var(--red)}
+.filters button{border:2px solid var(--red);color:var(--red);background:var(--surface)}
+.filters button[aria-pressed="true"]{background:var(--red);color:var(--on-red);border-color:var(--red)}
+.oshi,.cal{border:2px solid var(--red);background:var(--surface)}
+.voice,.post{border:2px solid var(--red);background:var(--surface);border-radius:22px}
+.voice a,.post .go{background:var(--red);color:var(--on-red)}
+.item.soon::after{color:var(--on-red)}
+
+body{background-color:var(--paper)}
+.wrap{position:relative}
+/* フォルダのタブ */
+.tabs{background:transparent;padding:0;gap:0;border-radius:0;margin-top:22px;grid-template-columns:1fr 1fr;border-bottom:4px solid var(--tab-on);position:relative}
+.tabs button{border-radius:16px 16px 0 0;background:var(--tab-off);color:var(--tab-off-ink);font-weight:900;font-size:1rem;letter-spacing:.06em;margin-top:8px;min-height:46px;border:2px solid var(--edge);border-bottom:0;position:relative;top:0}
+.tabs button + button{margin-left:-10px}
+.tabs button[aria-pressed="true"]{background:var(--tab-on);color:var(--tab-on-ink);margin-top:0;min-height:54px;z-index:2;box-shadow:none}
+/* 付箋・ちぎった紙 */
+.day h2{display:inline-flex;background:var(--label);color:var(--label-ink);padding:3px 14px;border-radius:4px;transform:rotate(-1.5deg);box-shadow:2px 2px 0 rgba(0,0,0,.12)}
+.day h2 span{color:inherit;opacity:.85}
+.item{border:0;border-radius:2px;margin-bottom:18px;padding:20px 16px 22px;background:var(--note1);box-shadow:0 6px 10px -6px rgba(0,0,0,.35);position:relative;transform:rotate(-.6deg)}
+.day .item:nth-of-type(2n){background:var(--note2);transform:rotate(.7deg)}
+.day .item:nth-of-type(3n){background:var(--note3);transform:rotate(-.3deg);clip-path:polygon(0 0,100% 0,100.00% 100%,95.83% calc(100% - 7px),91.67% 100%,87.50% calc(100% - 7px),83.33% 100%,79.17% calc(100% - 7px),75.00% 100%,70.83% calc(100% - 7px),66.67% 100%,62.50% calc(100% - 7px),58.33% 100%,54.17% calc(100% - 7px),50.00% 100%,45.83% calc(100% - 7px),41.67% 100%,37.50% calc(100% - 7px),33.33% 100%,29.17% calc(100% - 7px),25.00% 100%,20.83% calc(100% - 7px),16.67% 100%,12.50% calc(100% - 7px),8.33% 100%,4.17% calc(100% - 7px),0.00% 100%);box-shadow:none}
+.item::before{content:"";position:absolute;top:-9px;left:50%;width:84px;height:20px;margin-left:-42px;background:var(--tape);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.day .item:nth-of-type(3n)::before{top:0}
+.day .item:nth-of-type(3n).soon::after{right:8px;top:6px}
+.item.soon{background:var(--note-hot)}
+.item.soon::after{content:"もうすぐ!";position:absolute;right:-6px;top:-10px;background:var(--hot);color:#fff;font-size:.7rem;font-weight:900;padding:2px 8px;border-radius:999px;transform:rotate(6deg)}
+.item.done,.item.checked{background:var(--gray);opacity:.85}
+.tag{border-radius:999px}
+.tag.kind-close{background:var(--hot);color:#fff}
 </style>
 </head>
 <body>
