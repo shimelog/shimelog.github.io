@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:647dfa3d889ce5f7ddcf@shimelog
-DTSTAMP:20261217T074414Z
+DTSTAMP:20261217T084358Z
 DTSTART:20261215T142900Z
 DTEND:20261215T145900Z
 SUMMARY:【販売締切】SUPER★DRAGON STAR タワレコオンライン
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a01ba1d6f65bcb4e8c9f@shimelog
-DTSTAMP:20261217T074414Z
+DTSTAMP:20261217T084358Z
 DTSTART:20261215T142900Z
 DTEND:20261215T145900Z
 SUMMARY:【販売締切】SUPER★DRAGON STAR HMVオンライン抽選会
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d755648434a3edbfa93@shimelog
-DTSTAMP:20261217T074414Z
+DTSTAMP:20261217T084358Z
 DTSTART:20261218T022900Z
 DTEND:20261218T025900Z
 SUMMARY:【リセール締切・抽選】SUPER★DRAGON DRA FES 追加公
@@ -68,94 +68,24 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:270736412b8b90a41dea@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART:20261221T142900Z
-DTEND:20261221T145900Z
-SUMMARY:【販売締切】SUPER★DRAGON EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\nソロ表紙風メンバー別アクリル
- キーホルダーセット（受注生産・税込6\,050円）\n受注
- 生産限定商品\n公式の告知：https://super-dragon.jp/news/news11
- 875/\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://super-dragon.jp/news/news11875/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】SUPER★DRAGON EBiDAN 15周年BD＆本
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:005a99993941bce7a557@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART:20270131T142900Z
-DTEND:20270131T145900Z
-SUMMARY:【応募締切】SUPER★DRAGON STAR LINE MUSIC再生
-DESCRIPTION:Major 2nd Album『STAR』LINE MUSIC再生キャンペーン\n
- 1/30(土)までの再生数が対象\n公式の告知：https://super-dra
- gon.jp/news/news12147/\nしめろぐ（非公式）：https://shimelog.gi
- thub.io
-URL:https://super-dragon.jp/news/news12147/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切】SUPER★DRAGON STAR LINE MUSIC再生
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:88c834eeb4b455e98cd0@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】SUPER★DRAGON EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
- 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
- ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
- （グループ別）\n公式の告知：https://super-dragon.jp/news/new
- s11875/\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://super-dragon.jp/news/news11875/
-END:VEVENT
-BEGIN:VEVENT
-UID:65c60dd8079540b58bd5@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】SUPER★DRAGON Yes! 東京 新形態
-DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
- ・iiONDO盤・アナログ盤\n予約受付中（タワーレコード 
- オンラインはメンテナンス中で予約不可）。店舗特典
- は先着・なくなり次第終了。アナログ盤は特典対象外\
- n公式の告知：https://super-dragon.jp/news/news12182/\nしめろぐ
- （非公式）：https://shimelog.github.io
-URL:https://super-dragon.jp/news/news12182/
-END:VEVENT
-BEGIN:VEVENT
-UID:c4a73cb655d16c4ca4a0@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】SUPER★DRAGON Yes! 東京 新形態
-DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
- ・iiONDO盤・アナログ盤\n公式の告知：https://super-dragon.jp
- /news/news12026/\nしめろぐ（非公式）：https://shimelog.github.i
- o
-URL:https://super-dragon.jp/news/news12026/
-END:VEVENT
-BEGIN:VEVENT
-UID:72c44b326a33a00b04df@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:【発売日】SUPER★DRAGON EBiDANくじvol.3
-DESCRIPTION:EBiDANくじvol.3\nローソン/HMV\n取扱店舗・景品詳
- 細は後日発表\n公式の告知：https://super-dragon.jp/news/news11
- 961/\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://super-dragon.jp/news/news11961/
+UID:21daf26e4d2532e7b345@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:【応募締切】SUPER★DRAGON FC入会・継続キャンペー
+ ン
+DESCRIPTION:AREA SD 入会・継続・お友達紹介キャンペーン
+ （4CUT PHOTO）\n期間中の新規入会・継続・紹介で4CUT PHOTO
+ をランダム1種\nDRA FES 2026 追加公演 12/19(土) 豊洲PIT\n受
+ け取りは公演当日に会場FCブースで（MY PAGEの引換え画
+ 面を用意）\n公式の告知：https://app.super-dragon.jp/feature/81
+ 77223e8df6594db6e2e7204b1969cb\nしめろぐ（非公式）：https://shi
+ melog.github.io
+URL:https://app.super-dragon.jp/feature/8177223e8df6594db6e2e7204b1969cb
 END:VEVENT
 BEGIN:VEVENT
 UID:cb38c7f3b2337b8b0b1e@shimelog
-DTSTAMP:20261217T074414Z
+DTSTAMP:20261217T084358Z
 DTSTART:20261219T050000Z
 DTEND:20261219T053000Z
 SUMMARY:【応募締切・抽選】SUPER★DRAGON 受験番号宝くじ 1
@@ -177,19 +107,158 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:21daf26e4d2532e7b345@shimelog
-DTSTAMP:20261217T074414Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:【応募締切】SUPER★DRAGON FC入会・継続キャンペー
- ン
-DESCRIPTION:AREA SD 入会・継続・お友達紹介キャンペーン
- （4CUT PHOTO）\n期間中の新規入会・継続・紹介で4CUT PHOTO
- をランダム1種\nDRA FES 2026 追加公演 12/19(土) 豊洲PIT\n受
- け取りは公演当日に会場FCブースで（MY PAGEの引換え画
- 面を用意）\n公式の告知：https://app.super-dragon.jp/feature/81
- 77223e8df6594db6e2e7204b1969cb\nしめろぐ（非公式）：https://shi
- melog.github.io
-URL:https://app.super-dragon.jp/feature/8177223e8df6594db6e2e7204b1969cb
+UID:270736412b8b90a41dea@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART:20261221T142900Z
+DTEND:20261221T145900Z
+SUMMARY:【販売締切】SUPER★DRAGON EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\nソロ表紙風メンバー別アクリル
+ キーホルダーセット（受注生産・税込6\,050円）\n受注
+ 生産限定商品\n公式の告知：https://super-dragon.jp/news/news11
+ 875/\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news11875/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】SUPER★DRAGON EBiDAN 15周年BD＆本
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12e7111c89e03e45df55@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART:20261228T010000Z
+DTEND:20261228T013000Z
+SUMMARY:【販売開始・先着】SUPER★DRAGON ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
+ ンバーサイン＆メッセージ入りフォトカード（プリン
+ ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
+ 第終了\n公式の告知：https://super-dragon.jp/news/news12182/\nし
+ めろぐ（非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news12182/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売開始・先着】SUPER★DRAGON ニューイヤーE
+ BiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f990284ee4cce4f4b00@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART:20270111T142900Z
+DTEND:20270111T145900Z
+SUMMARY:【予約締切】SUPER★DRAGON ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
+ Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
+ この日時までの予約なら確実に用意。以降はなくなり
+ 次第終了\n公式の告知：https://super-dragon.jp/news/news12182/\n
+ しめろぐ（非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news12182/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【予約締切】SUPER★DRAGON ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46404b60b929031faaad@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【特典締切・先着】SUPER★DRAGON ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
+ \n公式の告知：https://super-dragon.jp/news/news12182/\nしめろぐ
+ （非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news12182/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【特典締切・先着】SUPER★DRAGON ニューイヤーE
+ BiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:50a62d9d1450101cabf9@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:【応募締切・抽選】SUPER★DRAGON ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
+ DAN×HMVコラボポスター 応募抽選\n12/28〜1/18にHMVで対象
+ 商品を購入した人が応募できる\n公式の告知：https://sup
+ er-dragon.jp/news/news12182/\nしめろぐ（非公式）：https://shime
+ log.github.io
+URL:https://super-dragon.jp/news/news12182/
+END:VEVENT
+BEGIN:VEVENT
+UID:005a99993941bce7a557@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART:20270131T142900Z
+DTEND:20270131T145900Z
+SUMMARY:【応募締切】SUPER★DRAGON STAR LINE MUSIC再生
+DESCRIPTION:Major 2nd Album『STAR』LINE MUSIC再生キャンペーン\n
+ 1/30(土)までの再生数が対象\n公式の告知：https://super-dra
+ gon.jp/news/news12147/\nしめろぐ（非公式）：https://shimelog.gi
+ thub.io
+URL:https://super-dragon.jp/news/news12147/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切】SUPER★DRAGON STAR LINE MUSIC再生
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88c834eeb4b455e98cd0@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】SUPER★DRAGON EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
+ 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
+ ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
+ （グループ別）\n公式の告知：https://super-dragon.jp/news/new
+ s11875/\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news11875/
+END:VEVENT
+BEGIN:VEVENT
+UID:65c60dd8079540b58bd5@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】SUPER★DRAGON Yes! 東京 新形態
+DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
+ ・iiONDO盤・アナログ盤\n予約受付中（タワーレコード 
+ オンラインはメンテナンス中で予約不可）。店舗特典
+ は先着・なくなり次第終了。アナログ盤は特典対象外\
+ n公式の告知：https://super-dragon.jp/news/news12182/\nしめろぐ
+ （非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news12182/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4a73cb655d16c4ca4a0@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】SUPER★DRAGON Yes! 東京 新形態
+DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
+ ・iiONDO盤・アナログ盤\n公式の告知：https://super-dragon.jp
+ /news/news12026/\nしめろぐ（非公式）：https://shimelog.github.i
+ o
+URL:https://super-dragon.jp/news/news12026/
+END:VEVENT
+BEGIN:VEVENT
+UID:72c44b326a33a00b04df@shimelog
+DTSTAMP:20261217T084358Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:【発売日】SUPER★DRAGON EBiDANくじvol.3
+DESCRIPTION:EBiDANくじvol.3\nローソン/HMV\n取扱店舗・景品詳
+ 細は後日発表\n公式の告知：https://super-dragon.jp/news/news11
+ 961/\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://super-dragon.jp/news/news11961/
 END:VEVENT
 END:VCALENDAR
