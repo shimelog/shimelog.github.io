@@ -48,7 +48,15 @@ def get(url):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "ja"})
             with urllib.request.urlopen(req, timeout=30) as r:
-                body = r.read().decode("utf-8", "replace")
+                raw = r.read()
+                cs = r.headers.get_content_charset()
+            if not cs:                                    # EUC-JP や Shift_JIS のページ（楽天ブックスなど）は meta から文字コードを読む
+                m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:3000])
+                cs = m.group(1).decode() if m else "utf-8"
+            try:
+                body = raw.decode(cs, "replace")
+            except LookupError:
+                body = raw.decode("utf-8", "replace")
             time.sleep(1.0)  # サイトに負荷をかけないよう1秒あける
             return body
         except Exception as ex:
@@ -397,6 +405,117 @@ def body_hash(lines):
     return hashlib.sha1("\n".join(lines).encode("utf-8")).hexdigest()[:16]
 
 
+
+# ---------- 本文中のリンク先 ----------
+# 公式の告知本文には「詳細はこちら」として特設ページ・LP・通販・チケットサイトへのリンクだけがあり、
+# 締切や当落の日程はリンク先にしか書かれていないことがある。新着・更新の告知と、締切がまだ先の告知は、
+# 本文中のリンク先も読んで本文の後ろにつなげる（関係のない内容は読み取りの段階で捨てる）。
+LINK_SKIP = re.compile(r"//(?:[^/]*\.)?(?:x\.com|twitter\.com|instagram\.com|youtube\.com|youtu\.be|tiktok\.com|facebook\.com|line\.me|lin\.ee|"
+                       r"apps\.apple\.com|play\.google\.com|spotify\.com|music\.apple\.com|music\.amazon\.|linkco\.re|lnk\.to|google\.[a-z.]+/maps|goo\.gl|maps\.app|"
+                       r"threads\.net|weibo\.c(?:om|n)|bilibili\.com|ameblo\.jp|note\.com)(?:/|$)|//(?:support|faq|help|books\.faq)\.", re.I)
+LINK_FILE_SKIP = re.compile(r"\.(?:pdf|jpe?g|png|gif|webp|svg|zip|mp4|mp3)(?:[?#]|$)", re.I)
+LINK_NAV_SKIP = re.compile(r"/(?:privacy|policy|terms|kiyaku|contact|faq|help|login|logout|signin|signup|join|entry/member|mypage|cart|sitemap|company|recruit)(?:[/.?]|$)", re.I)
+MAX_LINKS = 8          # 1つの告知から読むリンク先の数
+MAX_SUB_LINKS = 3      # リンク先（公式サイト以外）の同じフォルダ内でさらに読むページの数
+MAX_LINK_FETCH = 90    # 1回の巡回でリンク先を取得する上限（巡回時間を延ばしすぎないため）
+LINK_RESERVE = 30      # 新着・更新の告知のために残しておく取得数（締切が先の告知の読み直しはこの手前で止める）
+LINK_STATE = {"fetched": 0, "cache": {}}
+
+
+def body_links(h, base):
+    """本文部分（main／ヘッダー・ナビ・フッター以外）にあるリンクを、出てきた順に返す"""
+    b = re.sub(r"<(script|style).*?</\1>", "", h, flags=re.S)
+    m = re.search(r"<main.*?</main>", b, re.S)
+    b = m.group(0) if m else b
+    b = re.sub(r"<(header|nav|footer|aside)\b.*?</\1>", "", b, flags=re.S | re.I)
+    bh = urllib.parse.urlparse(base).netloc
+    out = []
+    for attrs, href, inner in re.findall(r"<a\s([^>]*?)href=[\"']([^\"']+)[\"']([^>]*>.*?)</a>", b, re.I | re.S):
+        if re.fullmatch(r"\s*(?:次へ|前へ|次の記事|前の記事|一覧|一覧へ|一覧ページに戻る|一覧に戻る|戻る|BACK|NEXT|PREV|TOP)\s*", clean(inner.split(">", 1)[-1]), re.I):
+            continue                                   # 前後の記事・一覧へのボタン
+        if re.search(r"class=[\"'][^\"']*(?:nav|pager|pagination|breadcrumb|share|sns|related)", attrs + inner.split(">", 1)[0], re.I):
+            continue
+        u = urllib.parse.urljoin(base, html.unescape(href).strip()).split("#")[0]
+        if not u.startswith("http") or u.rstrip("/") == base.rstrip("/"):
+            continue
+        if LINK_SKIP.search(u) or LINK_FILE_SKIP.search(u) or LINK_NAV_SKIP.search(u):
+            continue
+        pu = urllib.parse.urlparse(u)
+        if pu.netloc == bh and not re.search(r"\d", pu.path + pu.query) and not re.search(r"/(?:pages|special|feature|lp|campaign|event)s?/", pu.path, re.I):
+            continue                                   # 同じサイトのトップや一覧（/news など）はナビなので読まない（特設ページは読む）
+        if u not in out:
+            out.append(u)
+    return out
+
+
+def get_quick(url):
+    """リンク先用。巡回時間を延ばさないよう、ブラウザと同じ名乗りで1回だけ短い待ち時間で取りにいく"""
+    t0 = time.time()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "ja"})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            raw = r.read(3_000_000)
+            cs = r.headers.get_content_charset()
+    finally:
+        LINK_STATE["secs"] = LINK_STATE.get("secs", 0) + time.time() - t0
+        time.sleep(1.0)
+    if not cs:
+        m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:3000])
+        cs = m.group(1).decode() if m else "utf-8"
+    try:
+        return raw.decode(cs, "replace")
+    except LookupError:
+        return raw.decode("utf-8", "replace")
+
+
+def fetch_linked(u):
+    if u in LINK_STATE["cache"]:
+        return LINK_STATE["cache"][u]
+    if LINK_STATE["fetched"] >= MAX_LINK_FETCH:
+        return None
+    LINK_STATE["fetched"] += 1
+    try:
+        h = re.sub(r"<!--.*?-->", "", get_quick(u), flags=re.S)    # コメントアウトされて画面に出ていない部分は読まない
+        r = (h, main_lines(h)[:400])
+    except Exception:
+        r = ("", [])
+    LINK_STATE["cache"][u] = r
+    return r
+
+
+def linked_sections(url, h):
+    """本文中のリンク先を読む。公式サイト以外のリンク先は、同じフォルダ内のページをもう1段だけ読む。
+    戻り値は [(URL, 行のリスト)]。取得上限に達したら None（今回はリンク先の確認を見送る）"""
+    secs, seen = [], {url}
+    host = urllib.parse.urlparse(url).netloc
+    for u in body_links(h, url)[:MAX_LINKS]:
+        if u in seen: continue
+        seen.add(u)
+        r = fetch_linked(u)
+        if r is None: return None
+        hh, ls = r
+        if not ls: continue
+        secs.append((u, ls))
+        pu = urllib.parse.urlparse(u)
+        if pu.netloc == host: continue                 # 同じ公式サイト内のリンクは1段だけ
+        folder = pu.path.rsplit("/", 1)[0] + "/"
+        subs = [x for x in body_links(hh, u) if urllib.parse.urlparse(x).netloc == pu.netloc and urllib.parse.urlparse(x).path.startswith(folder)]
+        for u2 in subs[:MAX_SUB_LINKS]:
+            if u2 in seen: continue
+            seen.add(u2)
+            r2 = fetch_linked(u2)
+            if r2 is None: return None
+            if r2[1]: secs.append((u2, r2[1]))
+    return secs
+
+
+def flatten_links(secs):
+    out = []
+    for u, ls in secs:
+        out += [f"----- リンク先: {u} -----"] + ls
+    return out
+
+
 # ---------- check ----------
 def cmd_check(page, work):
     _, data = load_page(page)
@@ -429,15 +548,31 @@ def cmd_check(page, work):
         if not k and not recent:
             continue                               # 掲載から時間のたった未読の告知（グループ追加直後など）は読まない
         if k and not recent and url not in upcoming_urls:
-            seen[url] = k["hash"]; continue        # 古い既読の告知は再取得しない
+            seen[url] = {x: k.get(x) for x in ("hash", "lhash", "lchk")}; continue   # 古い既読の告知は再取得しない
         try:
-            lines = e["body"] if e.get("body") else main_lines(get(url))
+            raw = None if e.get("body") else get(url)
+            lines = e["body"] if e.get("body") else main_lines(raw)
         except Exception as ex:
             errors.append(f"{url}: {ex}"); continue
         hsh = body_hash(lines)
-        seen[url] = hsh
-        if k and k.get("hash") == hsh:
+        today_s = today.strftime("%Y-%m-%d")
+        changed = not k or k.get("hash") != hsh
+        # リンク先は、新着・本文が変わった告知は毎回、締切がまだ先の告知は1日1回読み直す
+        want_links = raw is not None and (changed or (url in upcoming_urls and k.get("lchk") != today_s
+                                                       and LINK_STATE["fetched"] < MAX_LINK_FETCH - LINK_RESERVE))
+        secs = linked_sections(url, raw) if want_links else None
+        if secs is None:
+            lh, lchk, link_lines = (k or {}).get("lhash"), (k or {}).get("lchk"), None
+        else:
+            link_lines = flatten_links(secs)
+            lh, lchk = body_hash(link_lines), today_s
+        seen[url] = {"hash": hsh, "lhash": lh, "lchk": lchk}
+        # これまでリンク先を記録していなかった告知は、今回の内容を基準として記録するだけにする（総点検は別に行う）
+        links_changed = bool(k) and "lhash" in k and secs is not None and k.get("lhash") != lh
+        if not changed and not links_changed:
             continue
+        if link_lines is None:
+            link_lines = []
         tags = e["site_tags"]
         if e["group"] == "iiONDO" and not tags:              # 一覧にタグがないときは詳細ページ冒頭のタグを使う
             tags = [m for m in GROUPS["iiONDO"] if m in lines[:12]]
@@ -448,11 +583,16 @@ def cmd_check(page, work):
         with open(fn, "w", encoding="utf-8") as f:
             f.write(f"URL: {url}\nグループ: {e['group']}\n掲載日: {e['pub']}\nカテゴリ: {', '.join(sorted(set(c for c in e['cats'] if c)))}\n"
                     f"サイトが付けたメンバーのタグ: {', '.join(tags) or 'なし'}\n状態: {'変更あり（前回読んだ内容から更新された）' if k else '新着'}\n"
-                    f"タイトル: {e['title']}\n----- 本文 -----\n" + "\n".join(lines) + "\n")
+                    f"タイトル: {e['title']}\n"
+                    + (f"リンク先: 本文中のリンク先 {sum(1 for l in link_lines if l.startswith('----- リンク先:'))}ページを本文の後ろにつないでいる{'（今回はリンク先だけが更新された）' if not changed else ''}\n" if link_lines else "")
+                    + "----- 本文 -----\n" + "\n".join(lines + link_lines) + "\n")
         todo.append({"url": url, "file": fn, "group": e["group"], "title": e["title"], "chars": sum(map(len, lines))})
+    if LINK_STATE["fetched"] >= MAX_LINK_FETCH:
+        errors.append(f"リンク先の取得が上限（{MAX_LINK_FETCH}ページ）に達したため、一部の告知のリンク先は次回に回しました")
     json.dump({"seen": seen, "todo": todo, "errors": errors, "checked_at": today.strftime("%Y-%m-%dT%H:%M")},
               open(os.path.join(work, "check.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"一覧にある告知 {len(listing)}件 / 読み取りが必要 {len(todo)}件 / 取得エラー {len(errors)}件")
+    print(f"（かかった時間 {int((now_jst() - today).total_seconds() // 60)}分 / リンク先の取得 {LINK_STATE['fetched']}ページ・{int(LINK_STATE.get('secs', 0))}秒）")
     for t in todo: print(f"  {t['file']}  ({t['chars']}字) {t['group']} {t['title'][:50]}")
     for er in errors: print("  取得エラー:", er)
     if not todo: print("NO_NEW")
@@ -639,7 +779,9 @@ def cmd_merge(page, work):
     # 既読の記録を更新（読み取りできなかった告知は記録しない）
     for url, hsh in chk["seen"].items():
         if url in report["missing"]: continue
-        articles[url] = {"hash": hsh, "listed": today.strftime("%Y-%m-%d")}
+        rec = dict(hsh) if isinstance(hsh, dict) else {"hash": hsh}
+        rec = {k2: v for k2, v in rec.items() if v is not None}
+        articles[url] = dict(rec, listed=today.strftime("%Y-%m-%d"))
     limit = (today - timedelta(days=KEEP_PAST_DAYS)).strftime("%Y-%m-%dT%H:%M")
     events = sorted((e for e in events if e["at"] >= limit), key=lambda e: (e["at"], e["group"]))
     pending = sorted((e for e in pending if e["at"] >= today.strftime("%Y-%m-%dT%H:%M")), key=lambda e: e["at"])
