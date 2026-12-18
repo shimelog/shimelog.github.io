@@ -414,7 +414,7 @@ LINK_SKIP = re.compile(r"//(?:[^/]*\.)?(?:x\.com|twitter\.com|instagram\.com|you
                        r"apps\.apple\.com|play\.google\.com|spotify\.com|music\.apple\.com|music\.amazon\.|linkco\.re|lnk\.to|google\.[a-z.]+/maps|goo\.gl|maps\.app|"
                        r"threads\.net|weibo\.c(?:om|n)|bilibili\.com|ameblo\.jp|note\.com)(?:/|$)|//(?:support|faq|help|books\.faq)\.", re.I)
 LINK_FILE_SKIP = re.compile(r"\.(?:pdf|jpe?g|png|gif|webp|svg|zip|mp4|mp3)(?:[?#]|$)", re.I)
-LINK_NAV_SKIP = re.compile(r"/(?:privacy|policy|terms|kiyaku|contact|faq|help|login|logout|signin|signup|join|entry/member|mypage|cart|sitemap|company|recruit)(?:[/.?]|$)", re.I)
+LINK_NAV_SKIP = re.compile(r"/(?:privacy|policy|terms|kiyaku|contact|contacthmv|inquiry|faq|help|login|logout|signin|signup|join|entry/member|mypage|cart|sitemap|company|recruit)(?:[/.?]|$)", re.I)
 MAX_LINKS = 8          # 1つの告知から読むリンク先の数
 MAX_SUB_LINKS = 3      # リンク先（公式サイト以外）の同じフォルダ内でさらに読むページの数
 MAX_LINK_FETCH = 160   # 1回の巡回でリンク先を取得する上限（巡回時間を延ばしすぎないため）
