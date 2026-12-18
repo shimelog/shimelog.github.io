@@ -417,8 +417,8 @@ LINK_FILE_SKIP = re.compile(r"\.(?:pdf|jpe?g|png|gif|webp|svg|zip|mp4|mp3)(?:[?#
 LINK_NAV_SKIP = re.compile(r"/(?:privacy|policy|terms|kiyaku|contact|faq|help|login|logout|signin|signup|join|entry/member|mypage|cart|sitemap|company|recruit)(?:[/.?]|$)", re.I)
 MAX_LINKS = 8          # 1つの告知から読むリンク先の数
 MAX_SUB_LINKS = 3      # リンク先（公式サイト以外）の同じフォルダ内でさらに読むページの数
-MAX_LINK_FETCH = 90    # 1回の巡回でリンク先を取得する上限（巡回時間を延ばしすぎないため）
-LINK_RESERVE = 30      # 新着・更新の告知のために残しておく取得数（締切が先の告知の読み直しはこの手前で止める）
+MAX_LINK_FETCH = 160   # 1回の巡回でリンク先を取得する上限（巡回時間を延ばしすぎないため）
+LINK_RESERVE = 90      # 新着・更新の告知のために残しておく取得数（締切が先の告知の読み直しはこの手前で止める）
 LINK_STATE = {"fetched": 0, "cache": {}}
 
 
@@ -566,6 +566,11 @@ def cmd_check(page, work):
         else:
             link_lines = flatten_links(secs)
             lh, lchk = body_hash(link_lines), today_s
+        if changed and want_links and secs is None:
+            # リンク先の取得上限に達したため、リンク先なしで読み取らせると予定が欠ける。今回は見送り、次回リンク先ごと読む
+            if k: seen[url] = {x: k.get(x) for x in ("hash", "lhash", "lchk")}
+            errors.append(f"{url}: リンク先の取得上限に達したため、次回の巡回で読み取ります")
+            continue
         seen[url] = {"hash": hsh, "lhash": lh, "lchk": lchk}
         # これまでリンク先を記録していなかった告知は、今回の内容を基準として記録するだけにする（総点検は別に行う）
         links_changed = bool(k) and "lhash" in k and secs is not None and k.get("lhash") != lh
@@ -776,6 +781,16 @@ def cmd_merge(page, work):
         pending = [e for e in pending if e["url"] != url] + held
         report["added"] += len(new)
         done_urls.add(url)
+    # 同じリンク先（HMV の特設ページなど）を複数の告知が載せていると、同じ予定が告知の数だけできる。
+    # 同じグループ・種類・日時・受付名・呼び名の予定は、先にあったもの1件だけ残す
+    seen_keys, uniq = set(), []
+    for e in events:
+        key = (e["group"], e["kind"], e["at"], e.get("label", ""), e.get("short", ""), tuple(e.get("members") or []))
+        if key in seen_keys:
+            continue
+        seen_keys.add(key); uniq.append(e)
+    report["dedup"] = len(events) - len(uniq)
+    events = uniq
     # 既読の記録を更新（読み取りできなかった告知は記録しない）
     for url, hsh in chk["seen"].items():
         if url in report["missing"]: continue
