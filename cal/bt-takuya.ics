@@ -10,26 +10,8 @@ X-WR-CALDESC:公式の告知から拾った締切（非公式）。申し
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:81a1a2ac48dc09a054ca@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261211T110000Z
-DTEND:20261211T113000Z
-SUMMARY:【販売開始】超特急 ドームグッズ事後通販
-DESCRIPTION:BULLET TRAIN 1st DOME LIVE Signal オフィシャルグッズ
- ＆生写真セット 事後通販\nONLINE SHOP「スタダ便」\n在庫
- がなくなり次第終了。新グッズ・新絵柄生写真・公式
- パンフレットあり\n公式の告知：https://bullettrain.jp/news/d
- etail/110306\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110306
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売開始】超特急 ドームグッズ事後通販
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:3adaec57f57f399ca24e@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261212T043000Z
 DTEND:20261212T050000Z
 SUMMARY:【当落発表・抽選】超特急 超特急×DISH// 機材席
@@ -42,27 +24,8 @@ DESCRIPTION:15th Anniversary Special Event「超特急×DISH//」\n『夢
 URL:https://bullettrain.jp/news/detail/110291
 END:VEVENT
 BEGIN:VEVENT
-UID:8fb71ce7b3ba6f40d9f0@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261213T142900Z
-DTEND:20261213T145900Z
-SUMMARY:【申込締切・抽選】超特急 FCアリーナツアー2027
-DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
- ぷ』会員限定先行\n公演 2027/5/4(火祝)〜8/29(日) 東京体
- 育館ほか全国9会場\n申込者・同行者とも会員限定、入
- 場時は全員顔認証\n公式の告知：https://bullettrain.jp/news/d
- etail/110286\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110286
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【申込締切・抽選】超特急 FCアリーナツアー2
- 027
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1201231431ec0078d6bb@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261213T142900Z
 DTEND:20261213T145900Z
 SUMMARY:【応募締切】超特急 Mステ観覧募集
@@ -80,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f771d322173603c96a9@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261214T083000Z
 DTEND:20261214T090000Z
 SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
@@ -95,7 +58,7 @@ URL:https://bullettrain.jp/news/detail/110235
 END:VEVENT
 BEGIN:VEVENT
 UID:be8902d1181711f398c1@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261215T083000Z
 DTEND:20261215T090000Z
 SUMMARY:【当選発表】超特急 Mステ観覧募集
@@ -108,7 +71,7 @@ URL:https://bullettrain.jp/news/detail/110307
 END:VEVENT
 BEGIN:VEVENT
 UID:7084ece9458cef42bc31@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:【発売日】超特急 エトランス・フィーバー
@@ -122,7 +85,7 @@ URL:https://bullettrain.jp/news/detail/110198
 END:VEVENT
 BEGIN:VEVENT
 UID:30e6f9da1e66466d69e2@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:【発売日】超特急 エトランス 夢8盤
@@ -136,7 +99,7 @@ URL:https://bullettrain.jp/news/detail/110239
 END:VEVENT
 BEGIN:VEVENT
 UID:05a5158c11f7abe6c8db@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:【発売日】超特急 エトランス・フィーバー
@@ -147,7 +110,7 @@ URL:https://bullettrain.jp/news/detail/110300
 END:VEVENT
 BEGIN:VEVENT
 UID:8a7ad1bb47be7570a428@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261217T093000Z
 DTEND:20261217T100000Z
 SUMMARY:【受付開始・先着】超特急 超特急×DISH// 整理券
@@ -167,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9f318a4edcb8190557c@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261219T043000Z
 DTEND:20261219T050000Z
 SUMMARY:【当落発表・抽選】超特急 FCアリーナツアー2027
@@ -178,379 +141,8 @@ DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
 URL:https://bullettrain.jp/news/detail/110286
 END:VEVENT
 BEGIN:VEVENT
-UID:4cb0a2ec52be6cd0384f@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261219T142900Z
-DTEND:20261219T145900Z
-SUMMARY:【申込締切・抽選】超特急 松尾太陽 ワンマン
-DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
- 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
- 際フォーラム ホールA\n同行者は非会員でも申込可\n公
- 式の告知：https://bullettrain.jp/news/detail/110301\nしめろぐ（
- 非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110301
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【申込締切・抽選】超特急 松尾太陽 ワンマン
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6a30362030ebbc5f986a@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261221T022900Z
-DTEND:20261221T025900Z
-SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第1次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
- ンバーで応募（chord会員登録が必要）\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
- ーバー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c02036cdab439770b117@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261221T142900Z
-DTEND:20261221T145900Z
-SUMMARY:【販売締切】超特急 EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\nソロ表紙風メンバー別アクリル
- キーホルダーセット（受注生産・税込6\,050円）\n全額
- 内金で注文する受注生産限定商品\n公式の告知：https://
- bullettrain.jp/news/detail/110242\nしめろぐ（非公式）：https://
- shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110242
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】超特急 EBiDAN 15周年BD＆本
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bcef642a2d2d55e3d556@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261222T142900Z
-DTEND:20261222T145900Z
-SUMMARY:【入金締切・抽選】超特急 FCアリーナツアー2027
-DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
- ぷ』会員限定先行\n公演 2027/5/4(火祝)〜8/29(日) 東京体
- 育館ほか全国9会場\n公式の告知：https://bullettrain.jp/news/
- detail/110286\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110286
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【入金締切・抽選】超特急 FCアリーナツアー2
- 027
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6c07af4713dffa1a3be7@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261223T083000Z
-DTEND:20261223T090000Z
-SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第1次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
- 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
- il/110260\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-END:VEVENT
-BEGIN:VEVENT
-UID:c8b0f9cade5cd26f3f13@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:【発売日】超特急 JUNON Throwback Book
-DESCRIPTION:超特急×JUNON 15th Anniversary Throwback Book Dear Memorie
- s\n夢8会員限定 選べる仲良しメモリアルPHOTOカード付セ
- ット\n4\,000円（税込）。PHOTOカードの絵柄は近日公開予
- 定\n公式の告知：https://bullettrain.jp/news/detail/110295\nしめ
- ろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110295
-END:VEVENT
-BEGIN:VEVENT
-UID:7385cab14637ac9d4755@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261226T022900Z
-DTEND:20261226T025900Z
-SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
- ンバーで応募（chord会員登録が必要）\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
- ーバー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9bed285614fa3bce529f@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261226T043000Z
-DTEND:20261226T050000Z
-SUMMARY:【当落発表・抽選】超特急 松尾太陽 ワンマン
-DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
- 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
- 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
- ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
- io
-URL:https://bullettrain.jp/news/detail/110301
-END:VEVENT
-BEGIN:VEVENT
-UID:eb8441f95b7a9a78c4b6@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261228T010000Z
-DTEND:20261228T013000Z
-SUMMARY:【販売開始・先着】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
- ンバーサイン＆メッセージ入りフォトカード（プリン
- ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
- 第終了\n公式の告知：https://bullettrain.jp/news/detail/110312\n
- しめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売開始・先着】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9cdc90a1dba15c69b15f@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261228T083000Z
-DTEND:20261228T090000Z
-SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
- 知（目安時間）。告知では「12月28日(水)」と曜日が食
- い違っている\n公式の告知：https://bullettrain.jp/news/detail/
- 110260\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-END:VEVENT
-BEGIN:VEVENT
-UID:214510720df8359e578d@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261229T142900Z
-DTEND:20261229T145900Z
-SUMMARY:【入金締切・抽選】超特急 松尾太陽 ワンマン
-DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
- 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
- 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
- ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
- io
-URL:https://bullettrain.jp/news/detail/110301
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【入金締切・抽選】超特急 松尾太陽 ワンマン
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e23f2fffb97873ecb50f@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270103T022900Z
-DTEND:20270103T025900Z
-SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
- ンバーで応募（chord会員登録が必要）\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
- ーバー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b88499f2207c89b12a25@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270105T083000Z
-DTEND:20270105T090000Z
-SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
- 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
- il/110260\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-END:VEVENT
-BEGIN:VEVENT
-UID:ddab05cdb82879713b9e@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270111T142900Z
-DTEND:20270111T145900Z
-SUMMARY:【予約締切】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
- Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
- この日時までの予約なら確実に用意。以降はなくなり
- 次第終了\n公式の告知：https://bullettrain.jp/news/detail/110312
- \nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【予約締切】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c3dee14f7ca68dd35bfe@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【特典締切・先着】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
- \n公式の告知：https://bullettrain.jp/news/detail/110312\nしめろ
- ぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【特典締切・先着】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f120ab1f56360b36c28b@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270130T142900Z
-DTEND:20270130T145900Z
-SUMMARY:【販売締切】超特急 トンチキランド2グッズ
-DESCRIPTION:トンチキランド2〜エトランス・フィーバー〜
-  オンライングッズ\nオンライン販売第二弾（受注販売
- ）\n受注販売のため期間中は誰でも購入可。2027年4月中
- 旬以降順次お届け\n公式の告知：https://bullettrain.jp/news/d
- etail/110264\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110264
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】超特急 トンチキランド2グッズ
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:00073e438046b8f2bcbe@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
- DAN×HMVコラボポスター 応募抽選\n12/28〜1/18にHMVで対象
- 商品を購入した人が応募できる\n公式の告知：https://bul
- lettrain.jp/news/detail/110312\nしめろぐ（非公式）：https://shi
- melog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-END:VEVENT
-BEGIN:VEVENT
-UID:b6efb83e1e15fa9d2907@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】超特急 EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
- 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
- ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
- （グループ別）\n公式の告知：https://bullettrain.jp/news/deta
- il/110242\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110242
-END:VEVENT
-BEGIN:VEVENT
-UID:bbf2901e8b6dee87a53f@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】超特急 Yes! 東京 新形態
-DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
- ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表\n公
- 式の告知：https://bullettrain.jp/news/detail/110274\nしめろぐ（
- 非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110274
-END:VEVENT
-BEGIN:VEVENT
-UID:bf16f685c8123cd3c6c2@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:【発売日】超特急 EBiDANくじ vol.3
-DESCRIPTION:EBiDANくじ vol.3\n1回790円（税込）、ローソン／H
- MVで販売。取り扱い店舗や景品詳細は後日発表\n公式の
- 告知：https://bullettrain.jp/news/detail/110255\nしめろぐ（非公
- 式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110255
-END:VEVENT
-BEGIN:VEVENT
-UID:2c2de5eccf175189c2a3@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20270309T142900Z
-DTEND:20270309T145900Z
-SUMMARY:【応募締切・抽選】超特急 超ハチャメチャトレ
- イン
-DESCRIPTION:超特急 15th Anniversary Museum「超ハチャメチャト
- レイン」\n前売入場券 応募抽選プレゼントキャンペー
- ン\n開催 2027/2/6(土)〜3/7(日) hmv museum 全国5会場\nローソ
- ンチケットで前売入場券を購入しエントリー。抽選で
- 計18名に直筆サイン・宛名入り展示パネル、当選発表
- は2027年4月上旬以降\n公式の告知：https://bullettrain.jp/news
- /detail/110244\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110244
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 超ハチャメチャト
- レイン
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f455628d4283087bffa4@shimelog
-DTSTAMP:20261218T120356Z
-DTSTART:20261224T022900Z
-DTEND:20261224T025900Z
-SUMMARY:【リセール締切・抽選】超特急 超特急×DISH// ト
- レード
-DESCRIPTION:15th Anniversary Special Event「超特急×DISH//」チケ
- ットトレード\nチケプラTrade（毎日抽選型）会員限定先
- 行／2次先行分\n公演 12/25(金) 国立代々木競技場 第一体
- 育館\n公演日前日11:59まで\n特設サイトの記載（持ち主
- 確認）\n公式の告知：https://bullettrain.jp/news/detail/110329\n
- しめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110329
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【リセール締切・抽選】超特急 超特急×DISH// 
- トレード
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:14f4744c87616db5dea5@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261220T142900Z
 DTEND:20261220T145900Z
 SUMMARY:【リセール締切・抽選】超特急 超特急×DISH// ト
@@ -571,8 +163,48 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:6a30362030ebbc5f986a@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261221T022900Z
+DTEND:20261221T025900Z
+SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第1次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
+ ンバーで応募（chord会員登録が必要）\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
+ ーバー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c02036cdab439770b117@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261221T142900Z
+DTEND:20261221T145900Z
+SUMMARY:【販売締切】超特急 EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\nソロ表紙風メンバー別アクリル
+ キーホルダーセット（受注生産・税込6\,050円）\n全額
+ 内金で注文する受注生産限定商品\n公式の告知：https://
+ bullettrain.jp/news/detail/110242\nしめろぐ（非公式）：https://
+ shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110242
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】超特急 EBiDAN 15周年BD＆本
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eb715d74b9df5dd9ff51@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261222T053000Z
 DTEND:20261222T060000Z
 SUMMARY:【当落発表・抽選】超特急 超特急×DISH// トレー
@@ -586,8 +218,26 @@ DESCRIPTION:15th Anniversary Special Event「超特急×DISH//」チケ
 URL:https://bullettrain.jp/news/detail/110329
 END:VEVENT
 BEGIN:VEVENT
+UID:bcef642a2d2d55e3d556@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261222T142900Z
+DTEND:20261222T145900Z
+SUMMARY:【入金締切・抽選】超特急 FCアリーナツアー2027
+DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
+ ぷ』会員限定先行\n公演 2027/5/4(火祝)〜8/29(日) 東京体
+ 育館ほか全国9会場\n公式の告知：https://bullettrain.jp/news/
+ detail/110286\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110286
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【入金締切・抽選】超特急 FCアリーナツアー2
+ 027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:67a1ccef728b8d072e44@shimelog
-DTSTAMP:20261218T120356Z
+DTSTAMP:20261218T153351Z
 DTSTART:20261223T053000Z
 DTEND:20261223T060000Z
 SUMMARY:【当落発表・抽選】超特急 超特急×DISH// トレー
@@ -599,5 +249,289 @@ DESCRIPTION:15th Anniversary Special Event「超特急×DISH//」チケ
  train.jp/news/detail/110329\nしめろぐ（非公式）：https://shimel
  og.github.io
 URL:https://bullettrain.jp/news/detail/110329
+END:VEVENT
+BEGIN:VEVENT
+UID:6c07af4713dffa1a3be7@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261223T083000Z
+DTEND:20261223T090000Z
+SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第1次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
+ 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
+ il/110260\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+END:VEVENT
+BEGIN:VEVENT
+UID:f455628d4283087bffa4@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261224T022900Z
+DTEND:20261224T025900Z
+SUMMARY:【リセール締切・抽選】超特急 超特急×DISH// ト
+ レード
+DESCRIPTION:15th Anniversary Special Event「超特急×DISH//」チケ
+ ットトレード\nチケプラTrade（毎日抽選型）会員限定先
+ 行／2次先行分\n公演 12/25(金) 国立代々木競技場 第一体
+ 育館\n公演日前日11:59まで\n特設サイトの記載（持ち主
+ 確認）\n公式の告知：https://bullettrain.jp/news/detail/110329\n
+ しめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110329
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【リセール締切・抽選】超特急 超特急×DISH// 
+ トレード
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b0f9cade5cd26f3f13@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:【発売日】超特急 JUNON Throwback Book
+DESCRIPTION:超特急×JUNON 15th Anniversary Throwback Book Dear Memorie
+ s\n夢8会員限定 選べる仲良しメモリアルPHOTOカード付セ
+ ット\n4\,000円（税込）。PHOTOカードの絵柄は近日公開予
+ 定\n公式の告知：https://bullettrain.jp/news/detail/110295\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110295
+END:VEVENT
+BEGIN:VEVENT
+UID:7385cab14637ac9d4755@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261226T022900Z
+DTEND:20261226T025900Z
+SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
+ ンバーで応募（chord会員登録が必要）\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
+ ーバー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb8441f95b7a9a78c4b6@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261228T010000Z
+DTEND:20261228T013000Z
+SUMMARY:【販売開始・先着】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
+ ンバーサイン＆メッセージ入りフォトカード（プリン
+ ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
+ 第終了\n公式の告知：https://bullettrain.jp/news/detail/110312\n
+ しめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売開始・先着】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9cdc90a1dba15c69b15f@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20261228T083000Z
+DTEND:20261228T090000Z
+SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
+ 知（目安時間）。告知では「12月28日(水)」と曜日が食
+ い違っている\n公式の告知：https://bullettrain.jp/news/detail/
+ 110260\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+END:VEVENT
+BEGIN:VEVENT
+UID:e23f2fffb97873ecb50f@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270103T022900Z
+DTEND:20270103T025900Z
+SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
+ ンバーで応募（chord会員登録が必要）\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
+ ーバー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b88499f2207c89b12a25@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270105T083000Z
+DTEND:20270105T090000Z
+SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
+ 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
+ il/110260\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+END:VEVENT
+BEGIN:VEVENT
+UID:ddab05cdb82879713b9e@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270111T142900Z
+DTEND:20270111T145900Z
+SUMMARY:【予約締切】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
+ Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
+ この日時までの予約なら確実に用意。以降はなくなり
+ 次第終了\n公式の告知：https://bullettrain.jp/news/detail/110312
+ \nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【予約締切】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3dee14f7ca68dd35bfe@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【特典締切・先着】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
+ \n公式の告知：https://bullettrain.jp/news/detail/110312\nしめろ
+ ぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【特典締切・先着】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c12383415b49615b94a9@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 公式X・Instagram フォトカード グループ別コンプリート
+ セット\n12/28から応募受付。HMV公式アカウントをフォロ
+ ーし、対象投稿をリポスト・いいねして欲しいグルー
+ プをコメント。当選者にのみDMで連絡\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110312\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f120ab1f56360b36c28b@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270130T142900Z
+DTEND:20270130T145900Z
+SUMMARY:【販売締切】超特急 トンチキランド2グッズ
+DESCRIPTION:トンチキランド2〜エトランス・フィーバー〜
+  オンライングッズ\nオンライン販売第二弾（受注販売
+ ）\n受注販売のため期間中は誰でも購入可。2027年4月中
+ 旬以降順次お届け\n公式の告知：https://bullettrain.jp/news/d
+ etail/110264\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110264
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】超特急 トンチキランド2グッズ
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00073e438046b8f2bcbe@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
+ DAN×HMVコラボポスター 応募抽選\n12/28〜1/18にHMVで対象
+ 商品を購入した人が応募できる\n公式の告知：https://bul
+ lettrain.jp/news/detail/110312\nしめろぐ（非公式）：https://shi
+ melog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+END:VEVENT
+BEGIN:VEVENT
+UID:bbf2901e8b6dee87a53f@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】超特急 Yes! 東京 新形態
+DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
+ ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表\n公
+ 式の告知：https://bullettrain.jp/news/detail/110274\nしめろぐ（
+ 非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110274
+END:VEVENT
+BEGIN:VEVENT
+UID:b6efb83e1e15fa9d2907@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】超特急 EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
+ 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
+ ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
+ （グループ別）\n公式の告知：https://bullettrain.jp/news/deta
+ il/110242\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110242
+END:VEVENT
+BEGIN:VEVENT
+UID:bf16f685c8123cd3c6c2@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:【発売日】超特急 EBiDANくじ vol.3
+DESCRIPTION:EBiDANくじ vol.3\n1回790円（税込）、ローソン／H
+ MVで販売。取り扱い店舗や景品詳細は後日発表\n公式の
+ 告知：https://bullettrain.jp/news/detail/110255\nしめろぐ（非公
+ 式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110255
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2de5eccf175189c2a3@shimelog
+DTSTAMP:20261218T153351Z
+DTSTART:20270309T142900Z
+DTEND:20270309T145900Z
+SUMMARY:【応募締切・抽選】超特急 超ハチャメチャトレ
+ イン
+DESCRIPTION:超特急 15th Anniversary Museum「超ハチャメチャト
+ レイン」\n前売入場券 応募抽選プレゼントキャンペー
+ ン\n開催 2027/2/6(土)〜3/7(日) hmv museum 全国5会場\nローソ
+ ンチケットで前売入場券を購入しエントリー。抽選で
+ 計18名に直筆サイン・宛名入り展示パネル、当選発表
+ は2027年4月上旬以降\n公式の告知：https://bullettrain.jp/news
+ /detail/110244\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110244
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 超ハチャメチャト
+ レイン
+TRIGGER:-PT1H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
