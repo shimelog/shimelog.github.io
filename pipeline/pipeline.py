@@ -538,11 +538,20 @@ def cmd_check(page, work):
         sys.exit("どのサイトの一覧も取得できませんでした。中止します。公開はしないでください。")
     today = now_jst()
     upcoming_urls = {e["url"] for e in data["events"] if e["at"] >= today.strftime("%Y-%m-%dT%H:%M")}
+    # 一覧から消えた古い告知や、手で追加した特設ページ・LPでも、締切がまだ先の予定があるものは毎回読み直す
+    # （あとから2次受付などが追記されることがあるため）
+    NO_REFETCH = re.compile(r"instagram\.com|eplus\.jp|l-tike\.com|x\.com|twitter\.com")
+    for u in sorted(upcoming_urls - set(listing)):
+        if NO_REFETCH.search(u) or (known.get(u) or {}).get("hash") == "manual":
+            continue
+        evs = [e for e in data["events"] if e["url"] == u]
+        listing[u] = {"group": evs[0]["group"], "title": evs[0]["title"], "pub": "", "cats": [],
+                      "site_tags": sorted({m for e in evs for m in e.get("members") or []}), "extra": True}
     seen, todo = {}, []
     for url, e in listing.items():
         k = known.get(url)
         e["url"] = url
-        if skip(e):
+        if not e.get("extra") and skip(e):
             continue
         recent = not e["pub"] or e["pub"] >= (today - timedelta(days=RECHECK_DAYS)).strftime("%Y-%m-%d")
         if not k and not recent:
@@ -556,6 +565,8 @@ def cmd_check(page, work):
             errors.append(f"{url}: {ex}"); continue
         hsh = body_hash(lines)
         today_s = today.strftime("%Y-%m-%d")
+        if e.get("extra") and not k:
+            seen[url] = {"hash": hsh}; continue           # 初めて記録する手追加のページは、今の内容を基準にするだけ
         changed = not k or k.get("hash") != hsh
         # リンク先は、新着・本文が変わった告知は毎回、締切がまだ先の告知は1日1回読み直す
         want_links = raw is not None and (changed or (url in upcoming_urls and k.get("lchk") != today_s
@@ -777,7 +788,10 @@ def cmd_merge(page, work):
             if today.strftime("%Y-%m-%d") <= EPLUS_REVIEW_UNTIL:
                 for o in new: o["problems"] = ["e+ から自動で拾った予定（最初の1週間は確認待ち）"]
                 held, new = held + new, []
-        events = [e for e in events if e["url"] != url] + new
+        # 持ち主がスクショなどで確認して手で追加した予定（note に「持ち主確認」）は、読み取り直しで消さない
+        nk = {(n["kind"], n["at"], n.get("label", "")) for n in new}
+        keep = [e for e in events if e["url"] == url and "持ち主確認" in (e.get("note") or "") and (e["kind"], e["at"], e.get("label", "")) not in nk]
+        events = [e for e in events if e["url"] != url] + new + keep
         pending = [e for e in pending if e["url"] != url] + held
         report["added"] += len(new)
         done_urls.add(url)
