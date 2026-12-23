@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:19418372dfb87a17f894@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261216T022900Z
 DTEND:20261216T025900Z
 SUMMARY:【リセール締切・抽選】原因は自分にある。 Labo
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:933875a510b9df06a9d9@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261216T090000Z
 DTEND:20261216T093000Z
 SUMMARY:【販売開始】原因は自分にある。 仮ノ現 楽天抽
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4b70cedb48c5014309d@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261218T082900Z
 DTEND:20261218T085900Z
 SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c08c66a9aa021bcfe365@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261218T090000Z
 DTEND:20261218T093000Z
 SUMMARY:【受付開始・抽選】原因は自分にある。 Laboratory
@@ -96,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:959245b77de57429484c@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261219T022900Z
 DTEND:20261219T025900Z
 SUMMARY:【リセール締切・抽選】原因は自分にある。 Labo
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3145b3585cb6eb6e7876@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261219T090000Z
 DTEND:20261219T093000Z
 SUMMARY:【販売開始】原因は自分にある。 仮ノ現 楽天抽
@@ -138,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:84d0099cd4d781258375@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261221T082900Z
 DTEND:20261221T085900Z
 SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
@@ -159,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb2200932bd96336ca33@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261221T142900Z
 DTEND:20261221T145900Z
 SUMMARY:【販売締切】原因は自分にある。 EBiDAN 15周年BD
@@ -180,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e344d0611c8d249fc459@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261224T090000Z
 DTEND:20261224T093000Z
 SUMMARY:【販売開始】原因は自分にある。 仮ノ現 楽天抽
@@ -200,305 +200,8 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:06fe195d8feb2a25b343@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261225T043000Z
-DTEND:20261225T050000Z
-SUMMARY:【当落発表・抽選】原因は自分にある。 深溟ツ
- アー
-DESCRIPTION:LIVE TOUR 2027 深溟\n各メンバー『＋KIRARI』会員
- 先行\n公演 2027/3/17(水)〜8/1(日) 全国ツアー\n公式の告知
- ：https://genjibu.jp/news/detail/2571\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2571
-END:VEVENT
-BEGIN:VEVENT
-UID:17bbcf39a1651440554c@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261225T142900Z
-DTEND:20261225T145900Z
-SUMMARY:【応募締切】原因は自分にある。 December SCRATCH
-DESCRIPTION:GNJB December SCRATCH 2026\n+KIRARI スクラッチ（ゲン
- ジブ観測所・+KIRARIのW会員限定・1回20ポイント）\n一部
- 景品は 12/27(日) GNJB FC Limited Tour Laboratory - Ne 東京公演で
- 引換\nA賞は12/27東京公演終演後の1on1メッセージラリー\
- n公式の告知：https://genjibu.jp/news/detail/2584\nしめろぐ（
- 非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2584
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切】原因は自分にある。 December SCRATCH
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0109ab1c9ee03cc9d0d0@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261226T082900Z
-DTEND:20261226T085900Z
-SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
- 選会
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
-  オンライン抽選会\n終演後トレカ抽選会（福岡公演分
- ）\n公演 12/25(金) Zepp Fukuoka\nチケットがなくても参加可
- ・クレジットカード決済のみ\n公式の告知：https://genjib
- u.jp/news/detail/2573\nしめろぐ（非公式）：https://shimelog.git
- hub.io
-URL:https://genjibu.jp/news/detail/2573
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】原因は自分にある。 仮ノ現 楽
- 天抽選会
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c1de83b128ca411a072f@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261226T090000Z
-DTEND:20261226T093000Z
-SUMMARY:【販売開始】原因は自分にある。 仮ノ現 楽天抽
- 選会
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
-  オンライン抽選会\n会場限定Meet&Greet抽選会（東京公演
- 分）\n公演 12/27(日) Zepp Haneda(TOKYO)\n予約は当日公演チケ
- ットを持つ本人のみ・M&G抽選は各部開演前まで\n公式
- の告知：https://genjibu.jp/news/detail/2573\nしめろぐ（非公式
- ）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2573
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売開始】原因は自分にある。 仮ノ現 楽
- 天抽選会
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:68c55bb0e11c6d306866@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261228T010000Z
-DTEND:20261228T013000Z
-SUMMARY:【販売開始・先着】原因は自分にある。 ニュー
- イヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
- ンバーサイン＆メッセージ入りフォトカード（プリン
- ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
- 第終了\n公式の告知：https://genjibu.jp/news/detail/2581\nしめ
- ろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2581
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売開始・先着】原因は自分にある。 ニュ
- ーイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fbd5b61aeec1d24b7beb@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261228T082900Z
-DTEND:20261228T085900Z
-SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
- 選会
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
-  オンライン抽選会\n終演後トレカ抽選会（東京公演分
- ）\n公演 12/27(日) Zepp Haneda(TOKYO)\nチケットがなくても参
- 加可・クレジットカード決済のみ\n公式の告知：https://
- genjibu.jp/news/detail/2573\nしめろぐ（非公式）：https://shimel
- og.github.io
-URL:https://genjibu.jp/news/detail/2573
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】原因は自分にある。 仮ノ現 楽
- 天抽選会
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b8c151978f578d228427@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261228T142900Z
-DTEND:20261228T145900Z
-SUMMARY:【入金締切・抽選】原因は自分にある。 深溟ツ
- アー
-DESCRIPTION:LIVE TOUR 2027 深溟\n各メンバー『＋KIRARI』会員
- 先行\n公演 2027/3/17(水)〜8/1(日) 全国ツアー\n公式の告知
- ：https://genjibu.jp/news/detail/2571\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2571
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【入金締切・抽選】原因は自分にある。 深溟
- ツアー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aa8a1f915b3f8b204c01@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20261229T113000Z
-DTEND:20261229T120000Z
-SUMMARY:【当選発表・抽選】原因は自分にある。 仮ノ現 
- オンライントーク会
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」個別オンライ
- ントーク会\nHMV&BOOKS online 対象商品予約（全額内金）\n
- トーク会 2027/2/22(月)・2/24(水)\nシリアルコードは2027/2/1
- 7(水)21:00にマイページで案内\n公式の告知：https://genjibu
- .jp/news/detail/2562\nしめろぐ（非公式）：https://shimelog.gith
- ub.io
-URL:https://genjibu.jp/news/detail/2562
-END:VEVENT
-BEGIN:VEVENT
-UID:2885694d4c2c66e70eb4@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20270111T142900Z
-DTEND:20270111T145900Z
-SUMMARY:【予約締切】原因は自分にある。 ニューイヤーE
- BiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
- Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
- この日時までの予約なら確実に用意。以降はなくなり
- 次第終了\n公式の告知：https://genjibu.jp/news/detail/2581\nし
- めろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2581
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【予約締切】原因は自分にある。 ニューイヤ
- ーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:713e11cb7d572dc57f9c@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【特典締切・先着】原因は自分にある。 ニュー
- イヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
- \n公式の告知：https://genjibu.jp/news/detail/2581\nしめろぐ（
- 非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2581
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【特典締切・先着】原因は自分にある。 ニュ
- ーイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:88881b4d369623f14df4@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【応募締切・抽選】原因は自分にある。 ニュー
- イヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 公式X・Instagram フォトカード グループ別コンプリート
- セット\n12/28から応募受付。HMV公式アカウントをフォロ
- ーし、対象投稿をリポスト・いいねして欲しいグルー
- プをコメント。当選者にのみDMで連絡\n公式の告知：htt
- ps://genjibu.jp/news/detail/2581\nしめろぐ（非公式）：https://s
- himelog.github.io
-URL:https://genjibu.jp/news/detail/2581
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】原因は自分にある。 ニュ
- ーイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2e7f125fd72dddca1c52@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】原因は自分にある。 EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
- 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
- ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
- （グループ別）\n公式の告知：https://genjibu.jp/news/detail/2
- 534\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2534
-END:VEVENT
-BEGIN:VEVENT
-UID:9560ef6e2b902a34eb8a@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】原因は自分にある。 Yes! 東京 新形態
-DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
- ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表（
- リンク先の特設ページではチェーン別の先着予約購入
- 特典を案内）\n公式の告知：https://genjibu.jp/news/detail/2555
- \nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2555
-END:VEVENT
-BEGIN:VEVENT
-UID:a81818f9960931fbc099@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:【発売日】原因は自分にある。 EBiDANくじvol.3
-DESCRIPTION:EBiDANくじvol.3 ～I feel warm inside when I'm with you.～
- \n1回790円（税込）、ローソン/HMVで販売。取り扱い店舗
- や景品詳細は後日発表\n公式の告知：https://genjibu.jp/news
- /detail/2546\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2546
-END:VEVENT
-BEGIN:VEVENT
-UID:11fb9f786d81480d072d@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:【発売日】原因は自分にある。 仮ノ現 Blu-ray
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」\n購入特典は
- 先着。各種特典絵柄は後日公開\n公式の告知：https://gen
- jibu.jp/news/detail/2561\nしめろぐ（非公式）：https://shimelog.
- github.io
-URL:https://genjibu.jp/news/detail/2561
-END:VEVENT
-BEGIN:VEVENT
-UID:42b5802c012515c28a42@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20270218T120000Z
-DTEND:20270218T123000Z
-SUMMARY:【受付開始・先着】原因は自分にある。 仮ノ現 
- オンライントーク会
-DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」個別オンライ
- ントーク会\nWithLIVE トーク枠予約（当選者対象）\nトー
- ク会 2027/2/22(月)・2/24(水)\n当選者のみ。シリアルコー
- ドが必要。予約後の変更・取消は不可\n公式の告知：ht
- tps://genjibu.jp/news/detail/2562\nしめろぐ（非公式）：https://
- shimelog.github.io
-URL:https://genjibu.jp/news/detail/2562
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【受付開始・先着】原因は自分にある。 仮ノ
- 現 オンライントーク会
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5c70745ddffaf19f7cef@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-SUMMARY:【応募締切・抽選】原因は自分にある。 ニュー
- イヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
- DAN×HMVコラボポスター 応募抽選\n2026/12/10〜2027/1/18にHMV
- で2/10発売『Yes! 東京』を購入した人が2/9から応募でき
- る。抽選で20名\n公式の告知：https://genjibu.jp/news/detail/25
- 81\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://genjibu.jp/news/detail/2581
-END:VEVENT
-BEGIN:VEVENT
 UID:17630bbf621791cfdd8e@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20261224T142900Z
 DTEND:20261224T145900Z
 SUMMARY:【応募締切・抽選】原因は自分にある。（小泉
@@ -519,24 +222,158 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8aec344275491507cea3@shimelog
-DTSTAMP:20261223T110106Z
-DTSTART:20270127T113000Z
-DTEND:20270127T120000Z
-SUMMARY:【当選発表・抽選】原因は自分にある。（小泉
- 光咲） 陽キャ芹沢 お渡し会
-DESCRIPTION:ドラマ『陽キャ集団にいる芹沢は、俺の前だ
- と様子がおかしい』公式フォトブック発売記念 お渡し
- 会（HMV）\nHMV&BOOKS online《イベント応募抽選》全額内金
- 予約（ローソンWEB会員限定）\n2027/2/11(木祝) HMV&BOOKS SHIB
- UYA\n当選者のみマイページで案内\n公式の告知：https://w
- ww.hmv.co.jp/news/article/261204115/\nしめろぐ（非公式）：https
- ://shimelog.github.io
-URL:https://www.hmv.co.jp/news/article/261204115/
+UID:06fe195d8feb2a25b343@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261225T043000Z
+DTEND:20261225T050000Z
+SUMMARY:【当落発表・抽選】原因は自分にある。 深溟ツ
+ アー
+DESCRIPTION:LIVE TOUR 2027 深溟\n各メンバー『＋KIRARI』会員
+ 先行\n公演 2027/3/17(水)〜8/1(日) 全国ツアー\n公式の告知
+ ：https://genjibu.jp/news/detail/2571\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2571
+END:VEVENT
+BEGIN:VEVENT
+UID:17bbcf39a1651440554c@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261225T142900Z
+DTEND:20261225T145900Z
+SUMMARY:【応募締切】原因は自分にある。 December SCRATCH
+DESCRIPTION:GNJB December SCRATCH 2026\n+KIRARI スクラッチ（ゲン
+ ジブ観測所・+KIRARIのW会員限定・1回20ポイント）\n一部
+ 景品は 12/27(日) GNJB FC Limited Tour Laboratory - Ne 東京公演で
+ 引換\nA賞は12/27東京公演終演後の1on1メッセージラリー\
+ n公式の告知：https://genjibu.jp/news/detail/2584\nしめろぐ（
+ 非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2584
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切】原因は自分にある。 December SCRATCH
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0109ab1c9ee03cc9d0d0@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261226T082900Z
+DTEND:20261226T085900Z
+SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
+ 選会
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
+  オンライン抽選会\n終演後トレカ抽選会（福岡公演分
+ ）\n公演 12/25(金) Zepp Fukuoka\nチケットがなくても参加可
+ ・クレジットカード決済のみ\n公式の告知：https://genjib
+ u.jp/news/detail/2573\nしめろぐ（非公式）：https://shimelog.git
+ hub.io
+URL:https://genjibu.jp/news/detail/2573
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】原因は自分にある。 仮ノ現 楽
+ 天抽選会
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1de83b128ca411a072f@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261226T090000Z
+DTEND:20261226T093000Z
+SUMMARY:【販売開始】原因は自分にある。 仮ノ現 楽天抽
+ 選会
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
+  オンライン抽選会\n会場限定Meet&Greet抽選会（東京公演
+ 分）\n公演 12/27(日) Zepp Haneda(TOKYO)\n予約は当日公演チケ
+ ットを持つ本人のみ・M&G抽選は各部開演前まで\n公式
+ の告知：https://genjibu.jp/news/detail/2573\nしめろぐ（非公式
+ ）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2573
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売開始】原因は自分にある。 仮ノ現 楽
+ 天抽選会
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:68c55bb0e11c6d306866@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261228T010000Z
+DTEND:20261228T013000Z
+SUMMARY:【販売開始・先着】原因は自分にある。 ニュー
+ イヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
+ ンバーサイン＆メッセージ入りフォトカード（プリン
+ ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
+ 第終了\n公式の告知：https://genjibu.jp/news/detail/2581\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2581
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売開始・先着】原因は自分にある。 ニュ
+ ーイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd5b61aeec1d24b7beb@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261228T082900Z
+DTEND:20261228T085900Z
+SUMMARY:【販売締切】原因は自分にある。 仮ノ現 楽天抽
+ 選会
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」楽天ブックス
+  オンライン抽選会\n終演後トレカ抽選会（東京公演分
+ ）\n公演 12/27(日) Zepp Haneda(TOKYO)\nチケットがなくても参
+ 加可・クレジットカード決済のみ\n公式の告知：https://
+ genjibu.jp/news/detail/2573\nしめろぐ（非公式）：https://shimel
+ og.github.io
+URL:https://genjibu.jp/news/detail/2573
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】原因は自分にある。 仮ノ現 楽
+ 天抽選会
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c151978f578d228427@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261228T142900Z
+DTEND:20261228T145900Z
+SUMMARY:【入金締切・抽選】原因は自分にある。 深溟ツ
+ アー
+DESCRIPTION:LIVE TOUR 2027 深溟\n各メンバー『＋KIRARI』会員
+ 先行\n公演 2027/3/17(水)〜8/1(日) 全国ツアー\n公式の告知
+ ：https://genjibu.jp/news/detail/2571\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2571
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【入金締切・抽選】原因は自分にある。 深溟
+ ツアー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa8a1f915b3f8b204c01@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20261229T113000Z
+DTEND:20261229T120000Z
+SUMMARY:【当選発表・抽選】原因は自分にある。 仮ノ現 
+ オンライントーク会
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」個別オンライ
+ ントーク会\nHMV&BOOKS online 対象商品予約（全額内金）\n
+ トーク会 2027/2/22(月)・2/24(水)\nシリアルコードは2027/2/1
+ 7(水)21:00にマイページで案内\n公式の告知：https://genjibu
+ .jp/news/detail/2562\nしめろぐ（非公式）：https://shimelog.gith
+ ub.io
+URL:https://genjibu.jp/news/detail/2562
 END:VEVENT
 BEGIN:VEVENT
 UID:c5576ac85f09e56d1e1e@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20270105T142900Z
 DTEND:20270105T145900Z
 SUMMARY:【応募締切・抽選】原因は自分にある。 仮ノ現 
@@ -556,8 +393,69 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2885694d4c2c66e70eb4@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20270111T142900Z
+DTEND:20270111T145900Z
+SUMMARY:【予約締切】原因は自分にある。 ニューイヤーE
+ BiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
+ Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
+ この日時までの予約なら確実に用意。以降はなくなり
+ 次第終了\n公式の告知：https://genjibu.jp/news/detail/2581\nし
+ めろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2581
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【予約締切】原因は自分にある。 ニューイヤ
+ ーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:713e11cb7d572dc57f9c@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【特典締切・先着】原因は自分にある。 ニュー
+ イヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
+ \n公式の告知：https://genjibu.jp/news/detail/2581\nしめろぐ（
+ 非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2581
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【特典締切・先着】原因は自分にある。 ニュ
+ ーイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88881b4d369623f14df4@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【応募締切・抽選】原因は自分にある。 ニュー
+ イヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 公式X・Instagram フォトカード グループ別コンプリート
+ セット\n12/28から応募受付。HMV公式アカウントをフォロ
+ ーし、対象投稿をリポスト・いいねして欲しいグルー
+ プをコメント。当選者にのみDMで連絡\n公式の告知：htt
+ ps://genjibu.jp/news/detail/2581\nしめろぐ（非公式）：https://s
+ himelog.github.io
+URL:https://genjibu.jp/news/detail/2581
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】原因は自分にある。 ニュ
+ ーイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:00e8cc7192da83d5d5fe@shimelog
-DTSTAMP:20261223T110106Z
+DTSTAMP:20261223T110210Z
 DTSTART:20270121T113000Z
 DTEND:20270121T120000Z
 SUMMARY:【当選発表・抽選】原因は自分にある。 仮ノ現 
@@ -569,5 +467,107 @@ DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」発売記念 ラ
  iversal-music.co.jp/genjibu/news/2026-12-23/\nしめろぐ（非公式）
  ：https://shimelog.github.io
 URL:https://www.universal-music.co.jp/genjibu/news/2026-12-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:8aec344275491507cea3@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20270127T113000Z
+DTEND:20270127T120000Z
+SUMMARY:【当選発表・抽選】原因は自分にある。（小泉
+ 光咲） 陽キャ芹沢 お渡し会
+DESCRIPTION:ドラマ『陽キャ集団にいる芹沢は、俺の前だ
+ と様子がおかしい』公式フォトブック発売記念 お渡し
+ 会（HMV）\nHMV&BOOKS online《イベント応募抽選》全額内金
+ 予約（ローソンWEB会員限定）\n2027/2/11(木祝) HMV&BOOKS SHIB
+ UYA\n当選者のみマイページで案内\n公式の告知：https://w
+ ww.hmv.co.jp/news/article/261204115/\nしめろぐ（非公式）：https
+ ://shimelog.github.io
+URL:https://www.hmv.co.jp/news/article/261204115/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7f125fd72dddca1c52@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】原因は自分にある。 EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
+ 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
+ ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
+ （グループ別）\n公式の告知：https://genjibu.jp/news/detail/2
+ 534\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2534
+END:VEVENT
+BEGIN:VEVENT
+UID:9560ef6e2b902a34eb8a@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】原因は自分にある。 Yes! 東京 新形態
+DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
+ ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表（
+ リンク先の特設ページではチェーン別の先着予約購入
+ 特典を案内）\n公式の告知：https://genjibu.jp/news/detail/2555
+ \nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2555
+END:VEVENT
+BEGIN:VEVENT
+UID:a81818f9960931fbc099@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:【発売日】原因は自分にある。 EBiDANくじvol.3
+DESCRIPTION:EBiDANくじvol.3 ～I feel warm inside when I'm with you.～
+ \n1回790円（税込）、ローソン/HMVで販売。取り扱い店舗
+ や景品詳細は後日発表\n公式の告知：https://genjibu.jp/news
+ /detail/2546\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2546
+END:VEVENT
+BEGIN:VEVENT
+UID:11fb9f786d81480d072d@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:【発売日】原因は自分にある。 仮ノ現 Blu-ray
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」\n購入特典は
+ 先着。各種特典絵柄は後日公開\n公式の告知：https://gen
+ jibu.jp/news/detail/2561\nしめろぐ（非公式）：https://shimelog.
+ github.io
+URL:https://genjibu.jp/news/detail/2561
+END:VEVENT
+BEGIN:VEVENT
+UID:42b5802c012515c28a42@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART:20270218T120000Z
+DTEND:20270218T123000Z
+SUMMARY:【受付開始・先着】原因は自分にある。 仮ノ現 
+ オンライントーク会
+DESCRIPTION:LIVE Blu-ray「ARENA TOUR 2026 仮ノ現」個別オンライ
+ ントーク会\nWithLIVE トーク枠予約（当選者対象）\nトー
+ ク会 2027/2/22(月)・2/24(水)\n当選者のみ。シリアルコー
+ ドが必要。予約後の変更・取消は不可\n公式の告知：ht
+ tps://genjibu.jp/news/detail/2562\nしめろぐ（非公式）：https://
+ shimelog.github.io
+URL:https://genjibu.jp/news/detail/2562
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【受付開始・先着】原因は自分にある。 仮ノ
+ 現 オンライントーク会
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c70745ddffaf19f7cef@shimelog
+DTSTAMP:20261223T110210Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:【応募締切・抽選】原因は自分にある。 ニュー
+ イヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
+ DAN×HMVコラボポスター 応募抽選\n2026/12/10〜2027/1/18にHMV
+ で2/10発売『Yes! 東京』を購入した人が2/9から応募でき
+ る。抽選で20名\n公式の告知：https://genjibu.jp/news/detail/25
+ 81\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://genjibu.jp/news/detail/2581
 END:VEVENT
 END:VCALENDAR
