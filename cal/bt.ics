@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:8a7ad1bb47be7570a428@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261217T093000Z
 DTEND:20261217T100000Z
 SUMMARY:【受付開始・先着】超特急 超特急×DISH// 整理券
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec43564817697fd0ca34@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261219T142900Z
 DTEND:20261219T145900Z
 SUMMARY:【申込締切・先着】超特急（カイ） 聖剣伝説3 
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:adb5ece6d1c6b5bd2005@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261220T010000Z
 DTEND:20261220T013000Z
 SUMMARY:【一般発売】超特急（カイ） 聖剣伝説3 舞台
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14f4744c87616db5dea5@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261220T142900Z
 DTEND:20261220T145900Z
 SUMMARY:【リセール締切・抽選】超特急 超特急×DISH// ト
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a30362030ebbc5f986a@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261221T022900Z
 DTEND:20261221T025900Z
 SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb715d74b9df5dd9ff51@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261222T053000Z
 DTEND:20261222T060000Z
 SUMMARY:【当落発表・抽選】超特急 超特急×DISH// トレー
@@ -128,7 +128,7 @@ URL:https://bullettrain.jp/news/detail/110329
 END:VEVENT
 BEGIN:VEVENT
 UID:bcef642a2d2d55e3d556@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261222T142900Z
 DTEND:20261222T145900Z
 SUMMARY:【入金締切・抽選】超特急 FCアリーナツアー2027
@@ -146,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:67a1ccef728b8d072e44@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261223T053000Z
 DTEND:20261223T060000Z
 SUMMARY:【当落発表・抽選】超特急 超特急×DISH// トレー
@@ -161,7 +161,7 @@ URL:https://bullettrain.jp/news/detail/110329
 END:VEVENT
 BEGIN:VEVENT
 UID:6c07af4713dffa1a3be7@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261223T083000Z
 DTEND:20261223T090000Z
 SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
@@ -175,7 +175,7 @@ URL:https://bullettrain.jp/news/detail/110260
 END:VEVENT
 BEGIN:VEVENT
 UID:f455628d4283087bffa4@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261224T022900Z
 DTEND:20261224T025900Z
 SUMMARY:【リセール締切・抽選】超特急 超特急×DISH// ト
@@ -196,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a700619e50cd5c42fe68@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261224T120000Z
 DTEND:20261224T123000Z
 SUMMARY:【一般発売・先着】超特急 超特急×DISH//
@@ -215,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:50ac445da0ef413acf6e@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261224T142900Z
 DTEND:20261224T145900Z
 SUMMARY:【応募締切】超特急 MECHA KUCHA
@@ -232,8 +232,19 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:33c64a9d63dc95d3939f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:【発売日】超特急 JUNON Throwback Book
+DESCRIPTION:『超特急×JUNON 15th Anniversary Throwback Book Dear Memo
+ ries』\n公式の告知：https://www.junon-tv.jp/articles/4730\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://www.junon-tv.jp/articles/4730
+END:VEVENT
+BEGIN:VEVENT
 UID:103d3f17ed787d0ff732@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:【配信開始】超特急 MECHA KUCHA
@@ -244,7 +255,7 @@ URL:https://bullettrain.jp/news/detail/110336
 END:VEVENT
 BEGIN:VEVENT
 UID:c8b0f9cade5cd26f3f13@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:【発売日】超特急 JUNON Throwback Book
@@ -256,19 +267,8 @@ DESCRIPTION:超特急×JUNON 15th Anniversary Throwback Book Dear Memorie
 URL:https://bullettrain.jp/news/detail/110295
 END:VEVENT
 BEGIN:VEVENT
-UID:33c64a9d63dc95d3939f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:【発売日】超特急 JUNON Throwback Book
-DESCRIPTION:『超特急×JUNON 15th Anniversary Throwback Book Dear Memo
- ries』\n公式の告知：https://www.junon-tv.jp/articles/4730\nしめ
- ろぐ（非公式）：https://shimelog.github.io
-URL:https://www.junon-tv.jp/articles/4730
-END:VEVENT
-BEGIN:VEVENT
 UID:31c402f814bcc24b3f19@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【販売締切】超特急（リョウガ） N3ST 先行販売
@@ -288,392 +288,8 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0c6cfe2d314f6f8ef614@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261226T020000Z
-DTEND:20261226T023000Z
-SUMMARY:【一般発売】超特急（リョウガ・ユーキ） ハイ
- ドアウト404
-DESCRIPTION:ハイドアウト404（ヨンマルヨン）Vol.9\n一般発
- 売\n公演 1/16(土) 一ツ橋ホール\nお一人様2枚まで。電子
- チケットのみ。リンク先（SOGO TOKYO）ではSOLD OUTと記載\
- n公式の告知：https://bullettrain.jp/news/detail/110263\nしめろ
- ぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110263
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【一般発売】超特急（リョウガ・ユーキ） ハ
- イドアウト404
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7385cab14637ac9d4755@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261226T022900Z
-DTEND:20261226T025900Z
-SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
- ンバーで応募（chord会員登録が必要）\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
- ーバー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9bed285614fa3bce529f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261226T043000Z
-DTEND:20261226T050000Z
-SUMMARY:【当落発表・抽選】超特急（タカシ） 松尾太陽 
- ワンマン
-DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
- 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
- 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
- ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
- io
-URL:https://bullettrain.jp/news/detail/110301
-END:VEVENT
-BEGIN:VEVENT
-UID:eb8441f95b7a9a78c4b6@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261228T010000Z
-DTEND:20261228T013000Z
-SUMMARY:【販売開始・先着】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
- ンバーサイン＆メッセージ入りフォトカード（プリン
- ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
- 第終了\n公式の告知：https://bullettrain.jp/news/detail/110312\n
- しめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売開始・先着】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9cdc90a1dba15c69b15f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261228T083000Z
-DTEND:20261228T090000Z
-SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
- 知（目安時間）。告知では「12月28日(水)」と曜日が食
- い違っている\n公式の告知：https://bullettrain.jp/news/detail/
- 110260\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-END:VEVENT
-BEGIN:VEVENT
-UID:214510720df8359e578d@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20261229T142900Z
-DTEND:20261229T145900Z
-SUMMARY:【入金締切・抽選】超特急（タカシ） 松尾太陽 
- ワンマン
-DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
- 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
- 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
- ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
- io
-URL:https://bullettrain.jp/news/detail/110301
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【入金締切・抽選】超特急（タカシ） 松尾太
- 陽 ワンマン
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e23f2fffb97873ecb50f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270103T022900Z
-DTEND:20270103T025900Z
-SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
- ンバーで応募（chord会員登録が必要）\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
- ーバー
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b88499f2207c89b12a25@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270105T083000Z
-DTEND:20270105T090000Z
-SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
- バー
-DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
- リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
- ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
- 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
- il/110260\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110260
-END:VEVENT
-BEGIN:VEVENT
-UID:65fd5e9c5feea194b9ea@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270106T142900Z
-DTEND:20270106T145900Z
-SUMMARY:【申込締切・抽選】超特急 FCアリーナツアー2027
-DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
- ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
- 体育館ほか全国9会場\n申込者・同行者とも会員限定で
- 、1公演につき4枚まで\n公式の告知：https://bullettrain.jp/n
- ews/detail/110330\nしめろぐ（非公式）：https://shimelog.github.
- io
-URL:https://bullettrain.jp/news/detail/110330
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【申込締切・抽選】超特急 FCアリーナツアー2
- 027
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ddab05cdb82879713b9e@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270111T142900Z
-DTEND:20270111T145900Z
-SUMMARY:【予約締切】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
- Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
- この日時までの予約なら確実に用意。以降はなくなり
- 次第終了\n公式の告知：https://bullettrain.jp/news/detail/110312
- \nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【予約締切】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0ac51564306ff72eafe3@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270115T043000Z
-DTEND:20270115T050000Z
-SUMMARY:【当落発表・抽選】超特急 FCアリーナツアー2027
-DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
- ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
- 体育館ほか全国9会場\n公式の告知：https://bullettrain.jp/ne
- ws/detail/110330\nしめろぐ（非公式）：https://shimelog.github.i
- o
-URL:https://bullettrain.jp/news/detail/110330
-END:VEVENT
-BEGIN:VEVENT
-UID:733f81a4fd2b41f8716f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【入金締切・抽選】超特急 FCアリーナツアー2027
-DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
- ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
- 体育館ほか全国9会場\n公式の告知：https://bullettrain.jp/ne
- ws/detail/110330\nしめろぐ（非公式）：https://shimelog.github.i
- o
-URL:https://bullettrain.jp/news/detail/110330
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【入金締切・抽選】超特急 FCアリーナツアー2
- 027
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c3dee14f7ca68dd35bfe@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【特典締切・先着】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
- \n公式の告知：https://bullettrain.jp/news/detail/110312\nしめろ
- ぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【特典締切・先着】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c12383415b49615b94a9@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270118T142900Z
-DTEND:20270118T145900Z
-SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
- 公式X・Instagram フォトカード グループ別コンプリート
- セット\n12/28から応募受付。HMV公式アカウントをフォロ
- ーし、対象投稿をリポスト・いいねして欲しいグルー
- プをコメント。当選者にのみDMで連絡\n公式の告知：htt
- ps://bullettrain.jp/news/detail/110312\nしめろぐ（非公式）：htt
- ps://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 ニューイヤーEBiDAN
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f120ab1f56360b36c28b@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270130T142900Z
-DTEND:20270130T145900Z
-SUMMARY:【販売締切】超特急 トンチキランド2グッズ
-DESCRIPTION:トンチキランド2〜エトランス・フィーバー〜
-  オンライングッズ\nオンライン販売第二弾（受注販売
- ）\n受注販売のため期間中は誰でも購入可。2027年4月中
- 旬以降順次お届け\n公式の告知：https://bullettrain.jp/news/d
- etail/110264\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110264
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【販売締切】超特急 トンチキランド2グッズ
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bbf2901e8b6dee87a53f@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】超特急 Yes! 東京 新形態
-DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
- ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表\n公
- 式の告知：https://bullettrain.jp/news/detail/110274\nしめろぐ（
- 非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110274
-END:VEVENT
-BEGIN:VEVENT
-UID:b6efb83e1e15fa9d2907@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:【発売日】超特急 EBiDAN 15周年BD＆本
-DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
- N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
- 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
- ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
- （グループ別）\n公式の告知：https://bullettrain.jp/news/deta
- il/110242\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110242
-END:VEVENT
-BEGIN:VEVENT
-UID:bf16f685c8123cd3c6c2@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:【発売日】超特急 EBiDANくじ vol.3
-DESCRIPTION:EBiDANくじ vol.3\n1回790円（税込）、ローソン／H
- MVで販売。取り扱い店舗や景品詳細は後日発表\n公式の
- 告知：https://bullettrain.jp/news/detail/110255\nしめろぐ（非公
- 式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110255
-END:VEVENT
-BEGIN:VEVENT
-UID:68be2aafd8df538d3785@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
-DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
- DAN×HMVコラボポスター 応募抽選\n2/9から応募受付。12/10
- 〜1/18にHMVで『Yes! 東京』（2/10発売）を購入した人が対
- 象。抽選で20名\n公式の告知：https://bullettrain.jp/news/detai
- l/110312\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110312
-END:VEVENT
-BEGIN:VEVENT
-UID:7f2c9e66b9b5f4fddb65@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270305T083000Z
-DTEND:20270305T090000Z
-SUMMARY:【申込締切・先着】超特急（カイ） 聖剣3 一般
- 発売
-DESCRIPTION:聖剣伝説3 TRIALS of MANA THE STAGE 再演 e+ 一般発売
- （東京）\ne+ 一般発売\n公演 2027/2/27(土)〜3/4(木)・3/6(土
- ) IMM THEATER\n公演ごとに前日18:00まで（この日時は3/6公
- 演分）。e+（イープラス）の受付情報から\n公式の告知
- ：https://eplus.jp/sf/detail/4221260004#bt\nしめろぐ（非公式）
- ：https://shimelog.github.io
-URL:https://eplus.jp/sf/detail/4221260004#bt
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【申込締切・先着】超特急（カイ） 聖剣3 一
- 般発売
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2c2de5eccf175189c2a3@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270309T142900Z
-DTEND:20270309T145900Z
-SUMMARY:【応募締切・抽選】超特急 超ハチャメチャトレ
- イン
-DESCRIPTION:超特急 15th Anniversary Museum「超ハチャメチャト
- レイン」\n前売入場券 応募抽選プレゼントキャンペー
- ン\n開催 2027/2/6(土)〜3/7(日) hmv museum 全国5会場\nローソ
- ンチケットで前売入場券を購入しエントリー。抽選で
- 計18名に直筆サイン・宛名入り展示パネル、当選発表
- は2027年4月上旬以降\n公式の告知：https://bullettrain.jp/news
- /detail/110244\nしめろぐ（非公式）：https://shimelog.github.io
-URL:https://bullettrain.jp/news/detail/110244
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【応募締切・抽選】超特急 超ハチャメチャト
- レイン
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5f65876d11754266b5d3@shimelog
-DTSTAMP:20261223T110642Z
-DTSTART:20270310T083000Z
-DTEND:20270310T090000Z
-SUMMARY:【申込締切・先着】超特急（カイ） 聖剣3 一般
- 発売
-DESCRIPTION:聖剣伝説3 TRIALS of MANA THE STAGE 再演 e+ 一般発売
- （大阪）\ne+ 一般発売\n公演 2027/3/12(金)・3/13(土) サン
- ケイホールブリーゼ\n3/12公演分は3/9 18:00まで（この日
- 時は3/13公演分）。e+（イープラス）の受付情報から\n
- 公式の告知：https://eplus.jp/sf/detail/4221260005#bt\nしめろぐ
- （非公式）：https://shimelog.github.io
-URL:https://eplus.jp/sf/detail/4221260005#bt
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【申込締切・先着】超特急（カイ） 聖剣3 一
- 般発売
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:64363ac93749b85af301@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（カイ） +KIRARI 15周年スクラ
@@ -694,7 +310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6c1f95854f71fae5aa4@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（リョウガ） +KIRARI 15周年ス
@@ -716,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0d04e2eeb568549d394@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（タクヤ） +KIRARI 15周年スク
@@ -738,7 +354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d78155c2651c5215b3a3@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（ユーキ） +KIRARI 15周年スク
@@ -760,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:580ff6a287ccd5c1b303@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（タカシ） +KIRARI 15周年スク
@@ -782,7 +398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:03fa1777bdeafd1b1070@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（シューヤ） +KIRARI 15周年ス
@@ -804,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3af9a662433cb04a1377@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（マサヒロ） +KIRARI 15周年ス
@@ -826,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c87d442f717c998f5b03@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（アロハ） +KIRARI 15周年スク
@@ -848,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd04ba600c0984120034@shimelog
-DTSTAMP:20261223T110642Z
+DTSTAMP:20261223T153741Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】超特急（ハル） +KIRARI 15周年スクラ
@@ -864,6 +480,386 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【応募締切】超特急（ハル） +KIRARI 15周年ス
  クラッチ
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6cfe2d314f6f8ef614@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261226T020000Z
+DTEND:20261226T023000Z
+SUMMARY:【一般発売】超特急（リョウガ・ユーキ） ハイ
+ ドアウト404
+DESCRIPTION:ハイドアウト404（ヨンマルヨン）Vol.9\n一般発
+ 売\n公演 1/16(土) 一ツ橋ホール\nお一人様2枚まで。電子
+ チケットのみ\n公式の告知：https://bullettrain.jp/news/detail/
+ 110263\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110263
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【一般発売】超特急（リョウガ・ユーキ） ハ
+ イドアウト404
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7385cab14637ac9d4755@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261226T022900Z
+DTEND:20261226T025900Z
+SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
+ ンバーで応募（chord会員登録が必要）\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
+ ーバー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bed285614fa3bce529f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261226T043000Z
+DTEND:20261226T050000Z
+SUMMARY:【当落発表・抽選】超特急 松尾太陽 ワンマン
+DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
+ 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
+ 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
+ ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
+ io
+URL:https://bullettrain.jp/news/detail/110301
+END:VEVENT
+BEGIN:VEVENT
+UID:eb8441f95b7a9a78c4b6@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261228T010000Z
+DTEND:20261228T013000Z
+SUMMARY:【販売開始・先着】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n対象商品1\,500円ごとにメ
+ ンバーサイン＆メッセージ入りフォトカード（プリン
+ ト）、Yes!東京1枚ごとに年賀状＋特別号。なくなり次
+ 第終了\n公式の告知：https://bullettrain.jp/news/detail/110312\n
+ しめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売開始・先着】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9cdc90a1dba15c69b15f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261228T083000Z
+DTEND:20261228T090000Z
+SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第2次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
+ 知（目安時間）。告知では「12月28日(水)」と曜日が食
+ い違っている\n公式の告知：https://bullettrain.jp/news/detail/
+ 110260\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+END:VEVENT
+BEGIN:VEVENT
+UID:214510720df8359e578d@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20261229T142900Z
+DTEND:20261229T145900Z
+SUMMARY:【入金締切・抽選】超特急 松尾太陽 ワンマン
+DESCRIPTION:松尾太陽 one man live\n+KIRARI「Solars.」会員先行\n
+ 公演 3/17(水)〜3/31(水) フェスティバルホール・東京国
+ 際フォーラム ホールA\n公式の告知：https://bullettrain.jp/n
+ ews/detail/110301\nしめろぐ（非公式）：https://shimelog.github.
+ io
+URL:https://bullettrain.jp/news/detail/110301
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【入金締切・抽選】超特急 松尾太陽 ワンマン
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e23f2fffb97873ecb50f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270103T022900Z
+DTEND:20270103T025900Z
+SUMMARY:【応募締切・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nCD封入のシリアルナ
+ ンバーで応募（chord会員登録が必要）\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110260\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 エトランス・フィ
+ ーバー
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b88499f2207c89b12a25@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270105T083000Z
+DTEND:20270105T090000Z
+SUMMARY:【当選発表・抽選】超特急 エトランス・フィー
+ バー
+DESCRIPTION:24th Single「エトランス・フィーバー」封入シ
+ リアル応募抽選\n第3次応募期間\n撮り鉄スペシャルイ
+ ベント 1/10(日) 関東／1/17(日) 関西\nchordからメールで通
+ 知（目安時間）\n公式の告知：https://bullettrain.jp/news/deta
+ il/110260\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110260
+END:VEVENT
+BEGIN:VEVENT
+UID:65fd5e9c5feea194b9ea@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270106T142900Z
+DTEND:20270106T145900Z
+SUMMARY:【申込締切・抽選】超特急 FCアリーナツアー2027
+DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
+ ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
+ 体育館ほか全国9会場\n申込者・同行者とも会員限定で
+ 、1公演につき4枚まで\n公式の告知：https://bullettrain.jp/n
+ ews/detail/110330\nしめろぐ（非公式）：https://shimelog.github.
+ io
+URL:https://bullettrain.jp/news/detail/110330
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【申込締切・抽選】超特急 FCアリーナツアー2
+ 027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddab05cdb82879713b9e@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270111T142900Z
+DTEND:20270111T145900Z
+SUMMARY:【予約締切】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\n＠
+ Loppi・HMV限定『Yes! 東京』メンバー別グッズ付セット\n
+ この日時までの予約なら確実に用意。以降はなくなり
+ 次第終了\n公式の告知：https://bullettrain.jp/news/detail/110312
+ \nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【予約締切】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac51564306ff72eafe3@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270115T043000Z
+DTEND:20270115T050000Z
+SUMMARY:【当落発表・抽選】超特急 FCアリーナツアー2027
+DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
+ ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
+ 体育館ほか全国9会場\n公式の告知：https://bullettrain.jp/ne
+ ws/detail/110330\nしめろぐ（非公式）：https://shimelog.github.i
+ o
+URL:https://bullettrain.jp/news/detail/110330
+END:VEVENT
+BEGIN:VEVENT
+UID:733f81a4fd2b41f8716f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【入金締切・抽選】超特急 FCアリーナツアー2027
+DESCRIPTION:BULLET TRAIN FUN CLUB ARENA TOUR 2027\n『夢の青春8きっ
+ ぷ』会員限定2次先行\n公演 2027/5/4(火祝)〜8/29(日) 東京
+ 体育館ほか全国9会場\n公式の告知：https://bullettrain.jp/ne
+ ws/detail/110330\nしめろぐ（非公式）：https://shimelog.github.i
+ o
+URL:https://bullettrain.jp/news/detail/110330
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【入金締切・抽選】超特急 FCアリーナツアー2
+ 027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3dee14f7ca68dd35bfe@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【特典締切・先着】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 店舗・HMV&BOOKS online 先着特典\n特典はなくなり次第終了
+ \n公式の告知：https://bullettrain.jp/news/detail/110312\nしめろ
+ ぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【特典締切・先着】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c12383415b49615b94a9@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270118T142900Z
+DTEND:20270118T145900Z
+SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nHMV
+ 公式X・Instagram フォトカード グループ別コンプリート
+ セット\n12/28から応募受付。HMV公式アカウントをフォロ
+ ーし、対象投稿をリポスト・いいねして欲しいグルー
+ プをコメント。当選者にのみDMで連絡\n公式の告知：htt
+ ps://bullettrain.jp/news/detail/110312\nしめろぐ（非公式）：htt
+ ps://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f120ab1f56360b36c28b@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270130T142900Z
+DTEND:20270130T145900Z
+SUMMARY:【販売締切】超特急 トンチキランド2グッズ
+DESCRIPTION:トンチキランド2〜エトランス・フィーバー〜
+  オンライングッズ\nオンライン販売第二弾（受注販売
+ ）\n受注販売のため期間中は誰でも購入可。2027年4月中
+ 旬以降順次お届け\n公式の告知：https://bullettrain.jp/news/d
+ etail/110264\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110264
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【販売締切】超特急 トンチキランド2グッズ
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbf2901e8b6dee87a53f@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】超特急 Yes! 東京 新形態
+DESCRIPTION:EBiDAN 15周年記念シングル『Yes! 東京』EBiDAN盤
+ ・iiONDO盤・アナログ盤\n予約受付開始日は後日発表\n公
+ 式の告知：https://bullettrain.jp/news/detail/110274\nしめろぐ（
+ 非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110274
+END:VEVENT
+BEGIN:VEVENT
+UID:b6efb83e1e15fa9d2907@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【発売日】超特急 EBiDAN 15周年BD＆本
+DESCRIPTION:Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』＆『EBiDA
+ N Visual Dictionary 2027』\n＠Loppi・HMV限定盤 Blu-ray（税込8\,8
+ 00円）／Visual Dictionary（税込4\,950円）\n＠Loppi・HMV店舗
+ ・HMV&BOOKS online限定。両方同時購入でB5クリアファイル
+ （グループ別）\n公式の告知：https://bullettrain.jp/news/deta
+ il/110242\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110242
+END:VEVENT
+BEGIN:VEVENT
+UID:bf16f685c8123cd3c6c2@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:【発売日】超特急 EBiDANくじ vol.3
+DESCRIPTION:EBiDANくじ vol.3\n1回790円（税込）、ローソン／H
+ MVで販売。取り扱い店舗や景品詳細は後日発表\n公式の
+ 告知：https://bullettrain.jp/news/detail/110255\nしめろぐ（非公
+ 式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110255
+END:VEVENT
+BEGIN:VEVENT
+UID:68be2aafd8df538d3785@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:【応募締切・抽選】超特急 ニューイヤーEBiDAN
+DESCRIPTION:HMV「ニューイヤーEBiDAN 2027」キャンペーン\nEBi
+ DAN×HMVコラボポスター 応募抽選\n2/9から応募受付。12/10
+ 〜1/18にHMVで『Yes! 東京』（2/10発売）を購入した人が対
+ 象。抽選で20名\n公式の告知：https://bullettrain.jp/news/detai
+ l/110312\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110312
+END:VEVENT
+BEGIN:VEVENT
+UID:7f2c9e66b9b5f4fddb65@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270305T083000Z
+DTEND:20270305T090000Z
+SUMMARY:【申込締切・先着】超特急（カイ） 聖剣3 一般
+ 発売
+DESCRIPTION:聖剣伝説3 TRIALS of MANA THE STAGE 再演 e+ 一般発売
+ （東京）\ne+ 一般発売\n公演 2027/2/27(土)〜3/4(木)・3/6(土
+ ) IMM THEATER\n公演ごとに前日18:00まで（この日時は3/6公
+ 演分）。e+（イープラス）の受付情報から\n公式の告知
+ ：https://eplus.jp/sf/detail/4221260004#bt\nしめろぐ（非公式）
+ ：https://shimelog.github.io
+URL:https://eplus.jp/sf/detail/4221260004#bt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【申込締切・先着】超特急（カイ） 聖剣3 一
+ 般発売
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2de5eccf175189c2a3@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270309T142900Z
+DTEND:20270309T145900Z
+SUMMARY:【応募締切・抽選】超特急 超ハチャメチャトレ
+ イン
+DESCRIPTION:超特急 15th Anniversary Museum「超ハチャメチャト
+ レイン」\n前売入場券 応募抽選プレゼントキャンペー
+ ン\n開催 2027/2/6(土)〜3/7(日) hmv museum 全国5会場\nローソ
+ ンチケットで前売入場券を購入しエントリー。抽選で
+ 計18名に直筆サイン・宛名入り展示パネル、当選発表
+ は2027年4月上旬以降\n公式の告知：https://bullettrain.jp/news
+ /detail/110244\nしめろぐ（非公式）：https://shimelog.github.io
+URL:https://bullettrain.jp/news/detail/110244
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】超特急 超ハチャメチャト
+ レイン
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f65876d11754266b5d3@shimelog
+DTSTAMP:20261223T153741Z
+DTSTART:20270310T083000Z
+DTEND:20270310T090000Z
+SUMMARY:【申込締切・先着】超特急（カイ） 聖剣3 一般
+ 発売
+DESCRIPTION:聖剣伝説3 TRIALS of MANA THE STAGE 再演 e+ 一般発売
+ （大阪）\ne+ 一般発売\n公演 2027/3/12(金)・3/13(土) サン
+ ケイホールブリーゼ\n3/12公演分は3/9 18:00まで（この日
+ 時は3/13公演分）。e+（イープラス）の受付情報から\n
+ 公式の告知：https://eplus.jp/sf/detail/4221260005#bt\nしめろぐ
+ （非公式）：https://shimelog.github.io
+URL:https://eplus.jp/sf/detail/4221260005#bt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【申込締切・先着】超特急（カイ） 聖剣3 一
+ 般発売
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
