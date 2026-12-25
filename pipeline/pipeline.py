@@ -420,6 +420,10 @@ MAX_SUB_LINKS = 3      # リンク先（公式サイト以外）の同じフォ�
 MAX_LINK_FETCH = 160   # 1回の巡回でリンク先を取得する上限（巡回時間を延ばしすぎないため）
 LINK_RESERVE = 90      # 新着・更新の告知のために残しておく取得数（締切が先の告知の読み直しはこの手前で止める）
 LINK_STATE = {"fetched": 0, "cache": {}}
+LINK_SEARCH_SKIP = re.compile(r"/search(?:[/?]|$)|[?&](?:performer|keyword|kw|q)=", re.I)   # 検索結果のページ（出演者検索など）は読まない
+# チケット販売サイトの「公演ごとのページ」。受付期間はここにしか書かれていないことが多いので、最優先で読む
+TICKET_DETAIL = re.compile(r"livepocket\.jp/e/|t\.pia\.jp/pia/(?:event|ticketInformation)|l-tike\.com/(?:order|concert|st1)|eplus\.jp/sf/detail|tixplus\.jp/feature/|teket\.jp/\d+/\d+|ticket\.rakuten\.co\.jp/", re.I)
+TICKET_HOST = re.compile(r"(?:^|\.)(?:livepocket\.jp|pia\.jp|l-tike\.com|eplus\.jp|teket\.jp|ticket\.rakuten\.co\.jp)$", re.I)
 
 
 def body_links(h, base):
@@ -438,13 +442,16 @@ def body_links(h, base):
         u = urllib.parse.urljoin(base, html.unescape(href).strip()).split("#")[0]
         if not u.startswith("http") or u.rstrip("/") == base.rstrip("/"):
             continue
-        if LINK_SKIP.search(u) or LINK_FILE_SKIP.search(u) or LINK_NAV_SKIP.search(u):
+        if LINK_SKIP.search(u) or LINK_FILE_SKIP.search(u) or LINK_NAV_SKIP.search(u) or LINK_SEARCH_SKIP.search(u):
             continue
         pu = urllib.parse.urlparse(u)
+        if TICKET_HOST.search(bh) and pu.netloc == bh and not TICKET_DETAIL.search(u):
+            continue                                   # チケットサイト内のお知らせ・特集などは読まない（公演ページだけ読む）
         if pu.netloc == bh and not re.search(r"\d", pu.path + pu.query) and not re.search(r"/(?:pages|special|feature|lp|campaign|event)s?/", pu.path, re.I):
             continue                                   # 同じサイトのトップや一覧（/news など）はナビなので読まない（特設ページは読む）
         if u not in out:
             out.append(u)
+    out.sort(key=lambda u: 0 if TICKET_DETAIL.search(u) else 1)   # 受付期間が書かれた公演ページを先に読む（上限で読み残さないため）
     return out
 
 
