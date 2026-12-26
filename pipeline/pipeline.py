@@ -40,6 +40,17 @@ def now_jst():
 BROWSER_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
 
 
+class SiteDown(Exception):
+    """サイトがメンテナンス画面などを返した（本文が読めない）。読めた扱いにせず、次回の巡回でまた読む"""
+
+
+def check_down(final_url, body):
+    # HMV はこの巡回の環境からだとメンテナンス画面（img.hmv.co.jp/sorry/…）に飛ばされることがある。
+    # その画面を本文として読むと「告知が書き換わった」と見なされ、載っている予定が消えるので、取得失敗として扱う
+    if re.search(r"/sorry/|/maintenance", final_url or "", re.I) or re.search(r"<title>\s*Maintenance Notice", body[:3000], re.I):
+        raise SiteDown(f"メンテナンス画面が返ってきました: {final_url}")
+
+
 def get(url):
     # 公式サイトによってはブラウザ以外のアクセスを403で断ることがあるので、失敗したら少し待ってブラウザと同じ名乗りでもう一度取りにいく
     last = None
@@ -50,6 +61,7 @@ def get(url):
             with urllib.request.urlopen(req, timeout=30) as r:
                 raw = r.read()
                 cs = r.headers.get_content_charset()
+                final = r.geturl()
             if not cs:                                    # EUC-JP や Shift_JIS のページ（楽天ブックスなど）は meta から文字コードを読む
                 m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:3000])
                 cs = m.group(1).decode() if m else "utf-8"
@@ -58,7 +70,10 @@ def get(url):
             except LookupError:
                 body = raw.decode("utf-8", "replace")
             time.sleep(1.0)  # サイトに負荷をかけないよう1秒あける
+            check_down(final, body)
             return body
+        except SiteDown:
+            raise
         except Exception as ex:
             last = ex
     raise last
@@ -463,6 +478,7 @@ def get_quick(url):
         with urllib.request.urlopen(req, timeout=12) as r:
             raw = r.read(3_000_000)
             cs = r.headers.get_content_charset()
+            final = r.geturl()
     finally:
         LINK_STATE["secs"] = LINK_STATE.get("secs", 0) + time.time() - t0
         time.sleep(1.0)
@@ -470,9 +486,11 @@ def get_quick(url):
         m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:3000])
         cs = m.group(1).decode() if m else "utf-8"
     try:
-        return raw.decode(cs, "replace")
+        body = raw.decode(cs, "replace")
     except LookupError:
-        return raw.decode("utf-8", "replace")
+        body = raw.decode("utf-8", "replace")
+    check_down(final, body)
+    return body
 
 
 def fetch_linked(u):
@@ -484,6 +502,9 @@ def fetch_linked(u):
     try:
         h = re.sub(r"<!--.*?-->", "", get_quick(u), flags=re.S)    # コメントアウトされて画面に出ていない部分は読まない
         r = (h, main_lines(h)[:400])
+    except SiteDown:
+        LINK_STATE.setdefault("down", set()).add(urllib.parse.urlparse(u).netloc)
+        return None                                    # リンク先がメンテナンス中なら、この告知のリンク確認は次回に回す（今の予定を消さない）
     except Exception:
         r = ("", [])
     LINK_STATE["cache"][u] = r
@@ -587,7 +608,8 @@ def cmd_check(page, work):
         if changed and want_links and secs is None:
             # リンク先の取得上限に達したため、リンク先なしで読み取らせると予定が欠ける。今回は見送り、次回リンク先ごと読む
             if k: seen[url] = {x: k.get(x) for x in ("hash", "lhash", "lchk")}
-            errors.append(f"{url}: リンク先の取得上限に達したため、次回の巡回で読み取ります")
+            why = "リンク先のサイトがメンテナンス画面を返したため" if LINK_STATE.get("down") else "リンク先の取得上限に達したため"
+            errors.append(f"{url}: {why}、次回の巡回で読み取ります")
             continue
         seen[url] = {"hash": hsh, "lhash": lh, "lchk": lchk}
         # これまでリンク先を記録していなかった告知は、今回の内容を基準として記録するだけにする（総点検は別に行う）
