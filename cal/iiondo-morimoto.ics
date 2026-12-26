@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:983c4dcbb742a96ed213@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261220T142900Z
 DTEND:20261220T145900Z
 SUMMARY:【申込締切・抽選】iiONDO 2nd Fan Meeting
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:856aed636ef8f8ea36a5@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261221T142900Z
 DTEND:20261221T145900Z
 SUMMARY:【応募締切・抽選】iiONDO Yes! 東京 CD購入整理券
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58008c5303a09f57ad95@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261221T142900Z
 DTEND:20261221T145900Z
 SUMMARY:【販売締切】iiONDO EBiDAN 15周年BD＆本
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6089d1fc504de2934e@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261223T103000Z
 DTEND:20261223T110000Z
 SUMMARY:【当選発表・抽選】iiONDO Yes! 東京 CD購入整理券
@@ -82,7 +82,7 @@ URL:https://iiondo.com/news/detail/357
 END:VEVENT
 BEGIN:VEVENT
 UID:ffc988b5774e99b7c182@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261225T142900Z
 DTEND:20261225T145900Z
 SUMMARY:【応募締切】iiONDO クリスマススクラッチ
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ab2eaaf7f1fe0914710@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261226T043000Z
 DTEND:20261226T050000Z
 SUMMARY:【当落発表・抽選】iiONDO 2nd Fan Meeting
@@ -111,7 +111,7 @@ URL:https://iiondo.com/news/detail/326
 END:VEVENT
 BEGIN:VEVENT
 UID:dacb229b4e6852447178@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261228T010000Z
 DTEND:20261228T013000Z
 SUMMARY:【販売開始・先着】iiONDO ニューイヤーEBiDAN
@@ -130,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a59140a4347696285b0@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20261229T142900Z
 DTEND:20261229T145900Z
 SUMMARY:【入金締切・抽選】iiONDO 2nd Fan Meeting
@@ -146,47 +146,142 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:40ab50068a4e7a6aa3e6@shimelog
-DTSTAMP:20261226T081150Z
+UID:21387cce1f7be40c4278@shimelog
+DTSTAMP:20261226T153847Z
 DTSTART:20270103T142900Z
 DTEND:20270103T145900Z
-SUMMARY:【申込締切・抽選】iiONDO（三村航輝・畑駿平・
- 守本勝倶・髙橋夢人・宮本琉成・大野遥斗・堀蒼寿・
- 三戸琳仁） ダンエビ祭
-DESCRIPTION:DAN！DAN！EBiDAN！ presents ダンエビ祭 〜ちょっ
- と遅めの新年会2027〜\nオフィシャル2次先行（チケット
- ぴあ）\n2027/2/16(火) 豊洲PIT 18:00開演・ICEx／Lienel／iiONDO
- 出演\n公開番組収録。希望の中から1公演のみ当選\n公
- 式の告知：https://t.pia.jp/pia/event/event.do?eventCd=2646257\nし
- めろぐ（非公式）：https://shimelog.github.io
-URL:https://t.pia.jp/pia/event/event.do?eventCd=2646257
+SUMMARY:【応募締切・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/6 豊砂公園）\nトーク
+ イベント 1/6(水) 豊砂公園 屋外特設ステージ\n無料。ス
+ マートフォンのLINEアプリから1人1枚。締切は予定\n公
+ 式の告知：https://iiondo.com/news/detail/382\nしめろぐ（非公
+ 式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/382
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【申込締切・抽選】iiONDO（三村航輝・畑駿平
- ・守本勝倶・髙橋夢人・宮本琉成・大野遥斗・堀蒼寿
- ・三戸琳仁） ダンエビ祭
+DESCRIPTION:【応募締切・抽選】iiONDO 移動教室 整理券
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f736cf0de10d957824b6@shimelog
-DTSTAMP:20261226T081150Z
-DTSTART:20270109T083000Z
-DTEND:20270109T090000Z
-SUMMARY:【当落発表・抽選】iiONDO（三村航輝・畑駿平・
- 守本勝倶・髙橋夢人・宮本琉成・大野遥斗・堀蒼寿・
- 三戸琳仁） ダンエビ祭
-DESCRIPTION:DAN！DAN！EBiDAN！ presents ダンエビ祭 〜ちょっ
- と遅めの新年会2027〜\nオフィシャル2次先行（チケット
- ぴあ）\n2027/2/16(火) 豊洲PIT 18:00開演・ICEx／Lienel／iiONDO
- 出演\n18:00頃から順次\n公式の告知：https://t.pia.jp/pia/even
- t/event.do?eventCd=2646257\nしめろぐ（非公式）：https://shimelo
- g.github.io
-URL:https://t.pia.jp/pia/event/event.do?eventCd=2646257
+UID:1adccb32d359cd58ace9@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270104T142900Z
+DTEND:20270104T145900Z
+SUMMARY:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/9 ダイバーシティ東京・1/11 イオ
+ ンモール堺鉄砲町）\nリリースイベント 1/9(土) ダイバ
+ ーシティ東京プラザ・1/11(月祝) イオンモール堺鉄砲町
+ \n無料。スマートフォンのLINEアプリから1人1枚。締切
+ は予定\n公式の告知：https://iiondo.com/news/detail/378\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/378
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd3081c95a1f77e98a5@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270105T103000Z
+DTEND:20270105T110000Z
+SUMMARY:【当選発表・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/6 豊砂公園）\nトーク
+ イベント 1/6(水) 豊砂公園 屋外特設ステージ\n整理番号
+ ・集合予定時間をLINEで発表（通知は届かない）\n公式
+ の告知：https://iiondo.com/news/detail/382\nしめろぐ（非公式
+ ）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/382
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9a84ed4dc3c1ebf8ea@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270106T103000Z
+DTEND:20270106T110000Z
+SUMMARY:【当選発表・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/9 ダイバーシティ東京・1/11 イオ
+ ンモール堺鉄砲町）\nリリースイベント 1/9(土) ダイバ
+ ーシティ東京プラザ・1/11(月祝) イオンモール堺鉄砲町
+ \n整理番号・集合予定時間をLINEで発表（通知は届かな
+ い）\n公式の告知：https://iiondo.com/news/detail/378\nしめろ
+ ぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/378
+END:VEVENT
+BEGIN:VEVENT
+UID:75eac9f0dcef2b1e2fe4@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270106T142900Z
+DTEND:20270106T145900Z
+SUMMARY:【応募締切・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/16 セブンパークアリ
+ オ柏）\nトークイベント 1/16(土) セブンパークアリオ柏
+ \n無料。スマートフォンのLINEアプリから1人1枚。締切
+ は予定\n公式の告知：https://iiondo.com/news/detail/383\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/383
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO 移動教室 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c88613f4004aed7a9712@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270106T142900Z
+DTEND:20270106T145900Z
+SUMMARY:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/17 豊砂公園）\nリリースイベント
+  1/17(日) 豊砂公園 屋外特設ステージ\n無料。スマート
+ フォンのLINEアプリから1人1枚。締切は予定\n公式の告
+ 知：https://iiondo.com/news/detail/379\nしめろぐ（非公式）：h
+ ttps://shimelog.github.io
+URL:https://iiondo.com/news/detail/379
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:074a34cb9fa0132aa71a@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270108T103000Z
+DTEND:20270108T110000Z
+SUMMARY:【当選発表・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/16 セブンパークアリ
+ オ柏）\nトークイベント 1/16(土) セブンパークアリオ柏
+ \n整理番号・集合予定時間をLINEで発表（通知は届かな
+ い）\n公式の告知：https://iiondo.com/news/detail/383\nしめろ
+ ぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/383
+END:VEVENT
+BEGIN:VEVENT
+UID:a54f52d08b507ade9565@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270108T103000Z
+DTEND:20270108T110000Z
+SUMMARY:【当選発表・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/17 豊砂公園）\nリリースイベント
+  1/17(日) 豊砂公園 屋外特設ステージ\n整理番号・集合
+ 予定時間をLINEで発表（通知は届かない）\n公式の告知
+ ：https://iiondo.com/news/detail/379\nしめろぐ（非公式）：http
+ s://shimelog.github.io
+URL:https://iiondo.com/news/detail/379
 END:VEVENT
 BEGIN:VEVENT
 UID:aceb5fca1c34dbcea639@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20270111T142900Z
 DTEND:20270111T145900Z
 SUMMARY:【予約締切】iiONDO ニューイヤーEBiDAN
@@ -204,7 +299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e1a108cbe6207bc256c@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20270111T142900Z
 DTEND:20270111T145900Z
 SUMMARY:【申込締切・抽選】iiONDO 2nd Fan Meeting
@@ -221,8 +316,41 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:be3321723142cf6f1cd8@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270113T142900Z
+DTEND:20270113T145900Z
+SUMMARY:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/24 イオンモール熱田）\nリリース
+ イベント 1/24(日) イオンモール熱田\n無料。スマートフ
+ ォンのLINEアプリから1人1枚。締切は予定\n公式の告知
+ ：https://iiondo.com/news/detail/380\nしめろぐ（非公式）：http
+ s://shimelog.github.io
+URL:https://iiondo.com/news/detail/380
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:569f9502641dba40029f@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270115T103000Z
+DTEND:20270115T110000Z
+SUMMARY:【当選発表・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/24 イオンモール熱田）\nリリース
+ イベント 1/24(日) イオンモール熱田\n整理番号・集合予
+ 定時間をLINEで発表（通知は届かない）\n公式の告知：h
+ ttps://iiondo.com/news/detail/380\nしめろぐ（非公式）：https://
+ shimelog.github.io
+URL:https://iiondo.com/news/detail/380
+END:VEVENT
+BEGIN:VEVENT
 UID:739b8d2e7bcca06b3247@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20270116T043000Z
 DTEND:20270116T050000Z
 SUMMARY:【当落発表・抽選】iiONDO 2nd Fan Meeting
@@ -234,7 +362,7 @@ URL:https://iiondo.com/news/detail/374
 END:VEVENT
 BEGIN:VEVENT
 UID:094baacb670a16638ec5@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20270118T142900Z
 DTEND:20270118T145900Z
 SUMMARY:【特典締切・先着】iiONDO ニューイヤーEBiDAN
@@ -251,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4e2f846fa35878bf4fc@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART:20270119T142900Z
 DTEND:20270119T145900Z
 SUMMARY:【入金締切・抽選】iiONDO 2nd Fan Meeting
@@ -267,8 +395,107 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2f635234d4f7edd2bf7c@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270120T142900Z
+DTEND:20270120T145900Z
+SUMMARY:【応募締切・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/31 イオンレイクタウ
+ ンkaze）\nトークイベント 1/31(日) イオンレイクタウンka
+ ze\n無料。スマートフォンのLINEアプリから1人1枚。締切
+ は予定\n公式の告知：https://iiondo.com/news/detail/384\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/384
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO 移動教室 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad5f6af0fe0f432425e@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270120T142900Z
+DTEND:20270120T145900Z
+SUMMARY:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/30 セブンパークアリオ柏）\nリリ
+ ースイベント 1/30(土) セブンパークアリオ柏\n無料。ス
+ マートフォンのLINEアプリから1人1枚。締切は予定\n公
+ 式の告知：https://iiondo.com/news/detail/381\nしめろぐ（非公
+ 式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/381
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切・抽選】iiONDO ツンデレシピ 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a60cc06d68c6ee98eab2@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270120T142900Z
+DTEND:20270120T145900Z
+SUMMARY:【応募締切】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/31 イオンレイクタウンkaze）\nリ
+ リースイベント 1/31(日) イオンレイクタウンkaze\n無料
+ 。スマートフォンのLINEアプリから1人1枚。締切は予定\
+ n公式の告知：https://iiondo.com/news/detail/360\nしめろぐ（非
+ 公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/360
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【応募締切】iiONDO ツンデレシピ 整理券
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4985d388e362f8202091@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270122T103000Z
+DTEND:20270122T110000Z
+SUMMARY:【当選発表・抽選】iiONDO 移動教室 整理券
+DESCRIPTION:『Yes! 飛び出せ! 僕らの移動教室』iiONDO追加開
+ 催 CD購入整理券\nLINE事前応募（1/31 イオンレイクタウ
+ ンkaze）\nトークイベント 1/31(日) イオンレイクタウンka
+ ze\n整理番号・集合予定時間をLINEで発表（通知は届か
+ ない）\n公式の告知：https://iiondo.com/news/detail/384\nしめ
+ ろぐ（非公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/384
+END:VEVENT
+BEGIN:VEVENT
+UID:92d0321c762714e161b3@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270122T103000Z
+DTEND:20270122T110000Z
+SUMMARY:【当選発表・抽選】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/30 セブンパークアリオ柏）\nリリ
+ ースイベント 1/30(土) セブンパークアリオ柏\n整理番号
+ ・集合予定時間をLINEで発表（通知は届かない）\n公式
+ の告知：https://iiondo.com/news/detail/381\nしめろぐ（非公式
+ ）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/381
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9868cac864165c0f35@shimelog
+DTSTAMP:20261226T153847Z
+DTSTART:20270122T103000Z
+DTEND:20270122T110000Z
+SUMMARY:【当選発表】iiONDO ツンデレシピ 整理券
+DESCRIPTION:『ツンデレシピ』リリースイベント CD購入整
+ 理券\nLINE事前応募（1/31 イオンレイクタウンkaze）\nリ
+ リースイベント 1/31(日) イオンレイクタウンkaze\n整理
+ 番号・集合予定時間をLINEで発表（通知は届かない）\n
+ 公式の告知：https://iiondo.com/news/detail/360\nしめろぐ（非
+ 公式）：https://shimelog.github.io
+URL:https://iiondo.com/news/detail/360
+END:VEVENT
+BEGIN:VEVENT
 UID:d506f4814c0f4ca9bcfb@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:【配信開始】iiONDO ツンデレシピ
@@ -279,7 +506,7 @@ URL:https://iiondo.com/news/detail/325
 END:VEVENT
 BEGIN:VEVENT
 UID:d50253e9c4cd0627f12b@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:【応募締切・抽選】iiONDO ニューイヤーEBiDAN
@@ -292,7 +519,7 @@ URL:https://iiondo.com/news/detail/358
 END:VEVENT
 BEGIN:VEVENT
 UID:4fcc86519e471bf5b2c6@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:【発売日】iiONDO Yes! 東京 新形態
@@ -304,7 +531,7 @@ URL:https://iiondo.com/news/detail/299
 END:VEVENT
 BEGIN:VEVENT
 UID:58f8330f3ceb7069dd7b@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:【発売日】iiONDO EBiDAN 15周年BD＆本
@@ -318,7 +545,7 @@ URL:https://iiondo.com/news/detail/249
 END:VEVENT
 BEGIN:VEVENT
 UID:dfc2b238b5e8d30c4d0f@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:【発売日】iiONDO EBiDANくじvol.3
@@ -330,7 +557,7 @@ URL:https://iiondo.com/news/detail/281
 END:VEVENT
 BEGIN:VEVENT
 UID:77fa5a96ede9f0495526@shimelog
-DTSTAMP:20261226T081150Z
+DTSTAMP:20261226T153847Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:【発売日】iiONDO ツンデレシピ
