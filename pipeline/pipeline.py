@@ -795,6 +795,12 @@ def cmd_merge(page, work):
             if today.strftime("%Y-%m-%d") <= EPLUS_REVIEW_UNTIL:
                 for o in new: o["problems"] = ["e+ から自動で拾った予定（最初の1週間は確認待ち）"]
                 held, new = held + new, []
+        # 持ち主が確認待ちから掲載（approve）した予定は、読み取り直しで同じもの（URL・種類・日時）が出たらそのまま載せる。
+        # 捨てた（reject）予定は、また出てきても確認待ちに戻さない
+        ok_keys, ng_keys = set(data.get("approved", [])), set(data.get("rejected", []))
+        for o in [o for o in held if pkey(o) in ok_keys]:
+            o.pop("problems", None); held.remove(o); new.append(o)
+        held = [o for o in held if pkey(o) not in ng_keys]
         # 持ち主がスクショなどで確認して手で追加した予定（note に「持ち主確認」）は、読み取り直しで消さない
         nk = {(n["kind"], n["at"], n.get("label", "")) for n in new}
         keep = [e for e in events if e["url"] == url and "持ち主確認" in (e.get("note") or "") and (e["kind"], e["at"], e.get("label", "")) not in nk]
@@ -824,6 +830,8 @@ def cmd_merge(page, work):
     live = {e["url"] for e in events} | {e["url"] for e in pending}
     old = (today - timedelta(days=45)).strftime("%Y-%m-%d")
     articles = {u: a for u, a in articles.items() if a.get("listed", "") >= old or u in live}
+    for k in ("approved", "rejected"):             # 日時が過ぎた記録は消す
+        data[k] = [x for x in data.get(k, []) if x.split("|")[2] >= limit]
     data.update(events=events, pending=pending, articles=articles, groups=GROUPS, fetched_at=today.strftime("%Y-%m-%dT%H:%M"))
     if PAGE_MARK in h:
         data["cal"] = {g: {"slug": gs, "members": ms} for g, (gs, ms) in CAL.items()}
@@ -838,6 +846,11 @@ def cmd_merge(page, work):
 
 
 # ---------- 確認待ちの予定 ----------
+def pkey(e):
+    """確認待ちから掲載・却下した予定を見分けるための鍵（URL・種類・日時）"""
+    return f"{e['url']}|{e['kind']}|{e['at']}"
+
+
 def cmd_pending(page, action="list", idx=None):
     """pending PAGE                 確認待ちの一覧
        pending PAGE approve N       N番をサイトに載せる（カレンダーも書き直す）
@@ -854,6 +867,8 @@ def cmd_pending(page, action="list", idx=None):
     e.pop("problems", None)
     if action == "approve":
         data["events"] = sorted(data["events"] + [e], key=lambda x: (x["at"], x["group"]))
+    key = "approved" if action == "approve" else "rejected"   # 読み取り直しで同じ予定が出たときのために覚えておく
+    data[key] = sorted(set(data.get(key, [])) | {pkey(e)})
     data["pending"] = pend
     save_page(page, h, data)
     if action == "approve" and PAGE_MARK in h:
