@@ -652,16 +652,32 @@ def norm(s):
 
 
 def dt_in_source(iso, text, need_time=True):
-    """抽出した日時が本文に実在するか。月日（＋時刻）が隣り合って書かれていることを確認する"""
+    """抽出した日時が本文に実在するか。月日（＋時刻）が書かれていることを確認する"""
     d = datetime.strptime(iso, "%Y-%m-%dT%H:%M")
     cands = [(d.month, d.day, d.hour, d.minute)]
     p = d - timedelta(days=1)
     cands.append((p.month, p.day, d.hour + 24, d.minute))      # 「26:00」表記
+    AM = r"(?:あさ|朝|午前|AM|am)?"
+    PM = r"(?:よる|夜|午後|PM|pm|夕方)"
+    NODATE = r"(?:(?!\d{1,2}\s*[月/]\s*\d)[^\n]|\n){0,160}?"   # 別の日付をはさまない範囲（次の行の「受付時間 09:00〜」なども拾う）
     for mo, da, h, mi in cands:
         date = rf"(?<!\d)0?{mo}\s*[月/.]\s*0?{da}(?!\d)日?"
-        pat = date + (rf"\s*(?:[（(][^）)]{{1,4}}[）)])?\s*0?{h}\s*:\s*{mi:02d}" if need_time else "")
-        if re.search(pat, text): return True
-        if not need_time: break
+        if not need_time:
+            if re.search(date, text): return True
+            break
+        times = [rf"{AM}\s*0?{h}\s*[:：時]\s*{mi:02d}"]
+        if mi == 0: times.append(rf"{AM}\s*0?{h}\s*時(?!\s*\d)")
+        if 13 <= h <= 23:                                     # 「よる8:00」「午後8時」
+            times.append(rf"{PM}\s*0?{h - 12}\s*[:：時]\s*{mi:02d}")
+            if mi == 0: times.append(rf"{PM}\s*0?{h - 12}\s*時(?!\s*\d)")
+        for t in times:
+            if re.search(date + r"\s*(?:[（(][^）)]{1,4}[）)])?\s*" + t, text): return True
+            if re.search(date + NODATE + t, text): return True
+    # 「公演日前日11:59まで」：翌日が本文にある日付（公演日）で、「前日11:59」と書かれている
+    n = d + timedelta(days=1)
+    if need_time and re.search(rf"前日\s*0?{d.hour}\s*[:：]\s*{d.minute:02d}", text) \
+            and re.search(rf"(?<!\d)0?{n.month}\s*[月/.]\s*0?{n.day}(?!\d)", text):
+        return True
     return False
 
 
